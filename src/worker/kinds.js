@@ -31,6 +31,13 @@ const KINDS = [
   { id: 'religion', labelAr: 'دين', form: 'video', slotsPerHour: 6 },
   { id: 'cartoon', labelAr: 'كرتون', form: 'video', slotsPerHour: 8 },
   // Long form: its own rate, because a film is not a two-minute slot.
+  // Gaming: Arabic gaming channels publish daily, so this is one of the better
+  // supplied kinds rather than a thin one.
+  { id: 'gaming', labelAr: 'ألعاب', form: 'video', slotsPerHour: 8 },
+  // Journalism: a reporter or a pundit is a subject with a name and a channel,
+  // and the names come out of the football items already ingested. No channel
+  // list yet - it prints zero until the miner finds them.
+  { id: 'journalism', labelAr: 'صحافة الكورة', form: 'video', slotsPerHour: 6 },
   { id: 'short_film', labelAr: 'فيلم قصير', form: 'long', slotsPerHour: 2 },
   { id: 'long_film', labelAr: 'فيلم طويل', form: 'long', slotsPerHour: 1 },
 ];

@@ -23,6 +23,17 @@ const youtubeAdapter = require('./sources/youtube');
 
 // Candidates, not facts: each is accepted only if its feed proves it.
 const KIND_SOURCES = {
+  // Three Arabic gaming channels that answered their feeds on 20 Dec: 10, 10
+  // and 10 entries. Quiet in the last 24 hours at 2am, which is the hour, not
+  // the channel.
+  gaming: [
+    { label: 'أبو فلة', handle: 'AboFlah', nameLatin: 'AboFlah' },
+    { label: 'بندريتا', handle: 'BanderitaX', nameLatin: 'BanderitaX' },
+    { label: 'رامي', handle: 'RA2Y', nameLatin: 'RA2Y' },
+  ],
+  // journalism has no channel list on purpose: the reporters are named in the
+  // football items the desk already ingests, so the miner finds them by name
+  // rather than this file guessing at handles.
   news: [
     { label: 'الجزيرة', channelId: 'UCfiwzLy-8yKzIbsmZTzxDgw', nameLatin: 'AlJazeera Arabic' },
     { label: 'BBC News عربي', channelId: 'UCelk6aHijZq-GJBBB9YpReA', nameLatin: 'BBC News Arabic' },
@@ -167,6 +178,9 @@ async function fillKind(kind, { now = Date.now() } = {}) {
       interests: require('./interests').profile(),
       config: { ...workerConfig, minScore: workerConfig.quota.clubVideoMinScore },
       video: true,
+      // This row is a channel the desk accepted: its uploads are ranked, not
+      // refused by a floor built for anonymous feed items.
+      fromChannel: true,
     };
     for (const item of feed.items.slice(0, workerConfig.quota.maxChannelPerFill)) {
       item.category = kind;
@@ -211,11 +225,46 @@ function coverage() {
   // A public feed is a source too. Counting only the channel table printed
   // "sources: 0" for culture while two RSS outlets were answering every cycle.
   return kinds.map((kind) => {
-    const sources = ((map.get(kind.id) || {}).n || 0) + (KIND_FEEDS[kind.id] || []).length;
-    const row = { kind: kind.id, form: kind.form, sources, accepted: (map.get(kind.id) || {}).accepted || 0 };
+    // Live channels are held in their own module: they are sources of a live
+    // card, not channels the desk polls for uploads.
+    const liveCount = kind.id === 'live' ? require('./live').LIVE_CHANNELS.length : 0;
+    // Sport is filled by the clubs, not by this table. Printing 0 made a
+    // working kind look empty, so the club channels are counted here too.
+    const clubCount =
+      kind.id === 'sport'
+        ? db.prepare("SELECT COUNT(*) AS n FROM clubs WHERE channel_id IS NOT NULL AND channel_id != ''").get().n
+        : 0;
+    const sources = ((map.get(kind.id) || {}).n || 0) + (KIND_FEEDS[kind.id] || []).length + liveCount + clubCount;
+    // "All YouTube" is the thing to avoid, and counting channels hides it. This
+    // counts distinct platforms that actually supplied a published item.
+    const platformRows = db
+      .prepare(
+        `SELECT DISTINCT CASE
+           WHEN w.source = 'youtube' OR w.source = 'youtube_live' THEN 'youtube'
+           WHEN w.source = 'rss' THEN 'outlet'
+           ELSE w.source END AS platform
+         FROM worker_clips w JOIN posts p ON p.id = w.post_id
+         WHERE w.decision = 'published' AND p.category = ?`
+      )
+      .all(kind.id);
+    const platforms = platformRows.map((row) => row.platform);
+    const row = {
+      kind: kind.id,
+      form: kind.form,
+      sources,
+      accepted: (map.get(kind.id) || {}).accepted || 0,
+      platforms,
+      platformCount: platforms.length,
+    };
     // A zero with a reason is a decision. A zero without one is an oversight.
     if (kind.id === 'social' && sources === 0) {
       row.note = 'no source: every public social timeline tried answered and was dead or wanted an account; see SOCIAL_REFUSALS';
+    }
+    if (kind.id === 'sport' && sources === 0) {
+      row.note = 'no club channel resolved yet: clubs still feed from their news query, and this counts channels only';
+    }
+    if (kind.id === 'journalism' && sources === 0) {
+      row.note = 'no channel list: reporters and outlets are subjects found by name in every kind\'s items, not a hand-written list';
     }
     return row;
   });
@@ -349,6 +398,26 @@ async function fillPodcasts({ now = Date.now(), limit = 2 } = {}) {
  * mas.to's #مصر tag timeline 200 with 5 posts, raseef22 200 with 100 items,
  * عرب 48 200 with 50. Three others refused and are not worked around.
  */
+/**
+ * Video platforms the desk is allowed to embed from, and the one it refused.
+ * Recorded as data so the status page can say it rather than a comment nobody
+ * reads.
+ */
+const VIDEO_PLATFORMS = [
+  {
+    platform: 'youtube',
+    state: 'accepted',
+    embed: 'https://www.youtube.com/embed/<id>',
+    why: 'Embed only, never a copy. The player carries no ad the app did not choose to show.',
+  },
+  {
+    platform: 'dailymotion',
+    state: 'refused',
+    embed: 'https://www.dailymotion.com/embed/video/<id>',
+    why: 'Embed works, but the player runs third-party ads before the clip (measured 20 Dec: an unsold-jewellery ad, then an overlay asking the viewer to install a browser extension). A stranger\'s advert inside the feed is not this app.',
+  },
+];
+
 const KIND_FEEDS = {
   // social is empty on purpose. The tag timelines answer, and they are dead:
   // see SOCIAL_REFUSALS below for what was measured. A kind with no source
@@ -471,4 +540,4 @@ function hasFeeds(kind) {
   return Boolean((KIND_FEEDS[kind] || []).length);
 }
 
-module.exports = { KIND_SOURCES, PODCASTS, KIND_FEEDS, SOCIAL_REFUSALS, ensureSources, resolveSource, fillKind, fillPodcasts, fillFeeds, hasFeeds, parsePodcast, list, coverage };
+module.exports = { KIND_SOURCES, PODCASTS, KIND_FEEDS, SOCIAL_REFUSALS, VIDEO_PLATFORMS, ensureSources, resolveSource, fillKind, fillPodcasts, fillFeeds, hasFeeds, parsePodcast, list, coverage };

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC Arabic]]></title>
+        <description><![CDATA[BBC Arabic - BBC News عربي]]></description>
+        <link>https://www.bbc.co.uk/arabic</link>
+        <image>
+            <url>http://www.bbc.co.uk/arabic/images/gel/rss_logo.gif</url>
+            <title>BBC Arabic</title>
+            <link>https://www.bbc.co.uk/arabic</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 19 Dec 2026 23:08:18 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/arabic/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[حقوق النشر محفوظة لهيئة الإذاعة البريطانية]]></copyright>
+        <language><![CDATA[ar]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[إدارة ترامب تواجه انتقادات في الكونغرس بسبب خطة لشحن أسلحة بقيمة 6 مليارات دولار إلى إسرائيل]]></title>
+            <description><![CDATA[الولايات المتحدة ستبيع أسلحة بقيمة 7.8 مليار دولار لأربع دول، من بينها إسرائيل، ما يثير انتقادات في الكونغرس الأمريكي]]></description>
+            <link>https://www.bbc.com/arabic/articles/cmwy5y06dw49o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/cmwy5y06dw49o#0</guid>
+            <pubDate>Sat, 19 Dec 2026 22:47:57 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA["انتصر حقّك يا أبي": الأردن يعتزم تنفيذ أحكام إعدام بحق 9 مدانين بقضايا "إرهابية" الليلة]]></title>
+            <description><![CDATA[بعد سنوات من هجمات أوقعت قتلى في الأردن، تنفذ السلطات أحكام الإعدام بحق تسعة مدانين بـ"قضايا إرهابية"]]></description>
+            <link>https://www.bbc.com/arabic/articles/c62050yqwnq8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/c62050yqwnq8o#0</guid>
+            <pubDate>Sat, 19 Dec 2026 21:08:29 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c87/live/d304d940-fbec-11f1-8df5-59da3d46e817.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[الحوثيون يعلنون استهداف ثلاث محطات كهرباء سعودية، ومقتل وإصابة عشرات الأشخاص في صنعاء]]></title>
+            <description><![CDATA[قُتل سبعة أشخاص وأصيب 20، السبت، في غارات سعودية على العاصمة اليمنية صنعاء، وفق ما أفادت وسائل إعلام تابعة لجماعة أنصار الله الحوثية، التي أعلنت من جانبها استهداف ثلاث محطات للكهرباء في جنوب المملكة.
+
+]]></description>
+            <link>https://www.bbc.com/arabic/articles/c639g9wpjkv4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/c639g9wpjkv4o#0</guid>
+            <pubDate>Sat, 19 Dec 2026 15:44:57 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d86/live/1c4df640-fbc0-11f1-9370-d5018922a27d.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[رومانيا تتهم روسيا بمهاجمة ثلاث سفن شحن في مياهها التابعة لحلف الناتو]]></title>
+            <description><![CDATA[تتزايد المخاوف في أنحاء أوروبا بشأن الهجمات الروسية التي تستهدف الدول الداعمة لأوكرانيا.]]></description>
+            <link>https://www.bbc.com/arabic/articles/crq5v57pnvwdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/crq5v57pnvwdo#0</guid>
+            <pubDate>Sat, 19 Dec 2026 17:44:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[لماذا توظف شركات صينية شباباً أفارقة لممارسة ألعاب الفيديو؟]]></title>
+            <description><![CDATA[يدفع لاعبو "دلتا فورس" في الصين المال لشبان أفارقة لخوض الأجزاء المملة من اللعبة نيابة عنهم.]]></description>
+            <link>https://www.bbc.com/arabic/articles/cwe9k91777xzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/cwe9k91777xzo#0</guid>
+            <pubDate>Sat, 19 Dec 2026 14:50:11 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png"/>
+        </item>
+        <item>
+            <title><![CDATA[الخارجية الأمريكية تمهد لترحيل آلاف اللاجئين الصوماليين من الولايات المتحدة]]></title>
+            <description><![CDATA[قال مساعد وزير الخارجية الأمريكي إن اللاجئين الصوماليين يعتمدون على إعانات الرعاية الاجتماعية الفيدرالية "بنسبة تفوق نسبتهم بين السكان"، وإن "مبالغ كبيرة من عائدات (هذه الإعانات) تُرسل إلى الصومال".]]></description>
+            <link>https://www.bbc.com/arabic/articles/c920x0kenndeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/c920x0kenndeo#0</guid>
+            <pubDate>Sat, 19 Dec 2026 13:12:07 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[سلام أم حرب؟ ماذا يعني خروج المينورسو من الصحراء الغربية؟]]></title>
+            <description><![CDATA[بعد أكثر من ثلاثة عقود من الجمود، يفتح غياب "المينورسو" فصلاً جديداً في نزاع الصحراء الغربية، بين مخاوف من عودة المواجهات وآمال بإيجاد تسوية طال انتظارها.]]></description>
+            <link>https://www.bbc.com/arabic/articles/cm9w97q7y7z1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/cm9w97q7y7z1o#0</guid>
+            <pubDate>Sat, 19 Dec 2026 07:02:10 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e20/live/98686560-ee57-11f1-b874-cd6f22e3a956.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[تحليل: انهيار مفاجئ في ولاء الجمهوريين لترامب داخل الكونغرس]]></title>
+            <description><![CDATA[بعد عامين من الولاء، انهار تماسك الجمهوريين خلف الرئيس دونالد ترامب بعد تصويت الكونغرس لإسقاط "النقض الرئاسي" بشأن ملفات إبستين، ما ينذر بمواجهة صعبة مع تولي الديمقراطيين السيطرة قريباً]]></description>
+            <link>https://www.bbc.com/arabic/articles/cm8949774172o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/cm8949774172o#0</guid>
+            <pubDate>Sat, 19 Dec 2026 04:26:29 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[شجرة عيد ميلاد عمرها 116 عاماً لا تزال تُستخدم كل عام]]></title>
+            <description><![CDATA[منذ عام 1910 لا تزال شجرة عيد ميلاد متحركة تعزف الموسيقى، تتوارثها عائلة إسكتلندية وتزينها سنوياً، رغم نجاتها من حريق سابق]]></description>
+            <link>https://www.bbc.com/arabic/articles/c5dj1jy7djpyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/c5dj1jy7djpyo#0</guid>
+            <pubDate>Sat, 19 Dec 2026 10:26:13 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c0f6/live/ca42d610-fad2-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ألبانيا.. إرث عثماني في قلب أوروبا]]></title>
+            <description><![CDATA[يحمل تاريخ ألبانيا إرثاً طويلًا من التحولات والصراعات التي رسمت ملامح البلاد عبر القرون.]]></description>
+            <link>https://www.bbc.com/arabic/watch/cwn707k0xglno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/cwn707k0xglno#2</guid>
+            <pubDate>Sat, 19 Dec 2026 12:36:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d82/live/18b41000-fba7-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ماذا نعرف عن كتائب حزب الله العراقية؟]]></title>
+            <description><![CDATA[أصدر رئيس الوزراء العراقي علي الزيدي أمراً بحل ألوية عسكرية مرتبطة بكتائب حزب الله، وإعادة توزيع مقاتليها على تشكيلات أخرى في هيئة الحشد الشعبي، مع ضمان حقوقهم وامتيازاتهم.
+فماذا نعرف عن كتائب حزب الله؟ وكيف تشكلت؟]]></description>
+            <link>https://www.bbc.com/arabic/watch/cry499d43p7ko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/cry499d43p7ko#2</guid>
+            <pubDate>Thu, 17 Dec 2026 14:48:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67ed/live/9b57bfc0-fa21-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[كيف سيطرت الصين على معادن الأرض النادرة؟]]></title>
+            <description><![CDATA[تعتمد معظم الأجهزة التقنية المتطورة التي نمتلكها على المعادن الأرضية النادرة، التي تسيطر عليها الصين، فلماذا تعتبر هذه العناصر الأرضية النادرة مهمة للغاية؟ وكيف يمكنها أن تقلب موازين الحرب التجارية؟]]></description>
+            <link>https://www.bbc.com/arabic/watch/c69vwz9jdgmmo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/c69vwz9jdgmmo#2</guid>
+            <pubDate>Wed, 16 Dec 2026 14:08:07 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/62cd/live/eb56ab40-f958-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[كيف تحدث الزلازل؟ وما أسبابها؟]]></title>
+            <description><![CDATA[بلغت حصيلة الضحايا في غانسو 59 قتيلاً و116 مصاباً، في حين قُتل شخصان وأصيب خمسة آخرون في منطقة نينغشيا المجاورة، وفق ما نقلته وكالة الأنباء الصينية الرسمية (شينخوا) عن السلطات المحلية.
+
+]]></description>
+            <link>https://www.bbc.com/arabic/watch/cm93rvn2gkleo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/cm93rvn2gkleo#2</guid>
+            <pubDate>Mon, 14 Dec 2026 08:49:03 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf93/live/8b3a3cf0-f79a-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[أسرار العائلة الحاكمة في كوريا الشمالية]]></title>
+            <description><![CDATA[شهدت سلالة كيم عقوداً من القتل والخيانة والصراعات على السلطة، ويعتقد بعض خبراء كوريا الشمالية أن هناك مرشحين آخرين محتملين لتولي زعامة واحدة من أكثر دول العالم قمعاً.]]></description>
+            <link>https://www.bbc.com/arabic/watch/cmjwjp8e1qxno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/cmjwjp8e1qxno#2</guid>
+            <pubDate>Sat, 12 Dec 2026 07:34:47 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a86/live/76c9f690-f3ba-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[بعلبكي في بلا قيود: الأوركسترا الوطنية اللبنانية لديها جمهور]]></title>
+            <description><![CDATA[أشار لبنان بعلبكي قائد الأوركسترا اللبناني إلى أنّ المشهد الثقافي والفني في لبنان لم يعد كما كان في السابق، في ظل التغيرات الكبيرة التي طرأت على طبيعة الإنتاج الفني وتراجع عدد العاملين في هذا المجال.]]></description>
+            <link>https://www.bbc.com/arabic/watch/cr15e59xxjjxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/cr15e59xxjjxo#5</guid>
+            <pubDate>Fri, 18 Dec 2026 19:46:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fee3/live/6b951590-fb1a-11f1-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[نبيلة جلال  في بلا قيود: شعارنا أن لا ندخل في حكومة لا يمكن محاسبتها.]]></title>
+            <description><![CDATA[أعربت نبيلة جلال رئيسة المجموعة النيابية لتحالف اليسار في مجلس النواب المغربي عن رفضها تطبيع علاقات بلادها مع إسرائيل وما يترتب عليه، مشددة على أنّ القضية الفسطينية من أدبيات اليسار.]]></description>
+            <link>https://www.bbc.com/arabic/watch/cw98728m87m1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/cw98728m87m1o#5</guid>
+            <pubDate>Fri, 11 Dec 2026 16:14:58 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a553/live/044e4260-f581-11f1-a177-cdd300155b36.png"/>
+        </item>
+        <item>
+            <title><![CDATA[التوأم: نسخة واحدة أم شخصيتان مختلفتان؟]]></title>
+            <description><![CDATA[هل يعني الانسجام بين التوأم أن تتشابه رغباتهم وطموحاتهم؟ وماذا يحدث لعلاقتهم حين يختار كل منهم مسارا مختلفا في الحياة؟ هذا هو ما نحاول فهمه في حلقة بي بي سي إكسترا هذا الأسبوع.]]></description>
+            <link>https://www.bbc.com/arabic/watch/cxj05g91ezndo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/cxj05g91ezndo#5</guid>
+            <pubDate>Thu, 10 Dec 2026 13:12:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/729f/live/1c2e9880-f49b-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[أسرع بـ 100 مرة.. كيف تسرّع تقنية Nuclera تطوير الأدوية بالذكاء الاصطناعي؟]]></title>
+            <description><![CDATA[أسرع بـ 100 مرة.. كيف تسرّع تقنية Nuclera تطوير الأدوية بالذكاء الاصطناعي؟]]></description>
+            <link>https://www.bbc.com/arabic/watch/cj5y177zy0gxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/watch/cj5y177zy0gxo#5</guid>
+            <pubDate>Mon, 07 Dec 2026 17:38:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d6ba/live/ee4cfbb0-f264-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[شاهد البث المباشر لتلفزيون بي بي سي]]></title>
+            <description><![CDATA[شاهد البث المباشر لتلفزيون بي بي سي]]></description>
+            <link>https://www.bbc.com/arabic/media-49522519?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/media-49522519#6</guid>
+            <pubDate>Fri, 30 Aug 2019 08:36:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/15DE1/production/_111696598_arabic_16_9_updated.png"/>
+        </item>
+        <item>
+            <title><![CDATA[هل تصبح لانا نسيبة أول امرأة تقود الأمم المتحدة؟]]></title>
+            <description><![CDATA[تعاقب على منصب الأمين العام تسعة أشخاص، جميعهم من الرجال، فهل تصبح الدبلوماسية الإماراتية لانا نسيبة أول امرأة تقود الأمم المتحدة؟]]></description>
+            <link>https://www.bbc.com/arabic/articles/c6eq440374v2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/c6eq440374v2o#7</guid>
+            <pubDate>Thu, 17 Dec 2026 18:31:10 GMT</pubDate>
+            <media:thumbnail width="240" height="159" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2961/live/3e011ce0-fa3f-11f1-9bf3-3358e77b22d3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[تحليل: هل تقود التطورات في السودان إلى مواجهة عسكرية بين مصر وإثيوبيا؟]]></title>
+            <description><![CDATA[تتصاعد التكهنات بشأن مواجهة عسكرية محتملة بين مصر وإثيوبيا على خلفية حشود لقوات الدعم السريع قرب الحدود السودانية، وسط تحذيرات مصرية وتباين آراء المحللين بين احتمال التدخل العسكري وترجيح الحلول الدبلوماسية.]]></description>
+            <link>https://www.bbc.com/arabic/articles/c85y1vxvp2g6o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/c85y1vxvp2g6o#7</guid>
+            <pubDate>Sat, 12 Dec 2026 07:36:51 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/873a/live/c64fac70-f5fc-11f1-9cb5-3146922d28f1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[مسؤول عسكري إسرائيلي لبي بي سي: تسليم خرائط أنفاق غزة ضمن مطالب إسرائيل لنزع سلاح الفصائل]]></title>
+            <description><![CDATA[تتناول القصة تعقيدات ترتيبات نزع السلاح في غزة، في ظل المطالب الإسرائيلية بتسليم خرائط الأنفاق، وتوسع السيطرة العسكرية على القطاع، ومستقبل الاتفاق ومواقف الأطراف المعنية.]]></description>
+            <link>https://www.bbc.com/arabic/articles/cj752yd3e9z4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/cj752yd3e9z4o#7</guid>
+            <pubDate>Fri, 11 Dec 2026 15:37:21 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8d2/live/033421c0-f62f-11f1-bbc1-63997c6f5d9c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ماذا يعني انتقال هجمات الحوثيين إلى الأبراج التجارية في الرياض؟]]></title>
+            <description><![CDATA[من برج الفيصلية إلى برج المملكة، طالت هجمات الحوثيين اثنين من أبرز معالم الرياض، وأُصيب 13 شخصاً في الهجوم الأخير. ماذا يكشف استهداف هذه الأبراج عن مسار المواجهة مع السعودية؟ وهل تسعى الحركة إلى الضغط على الرياض للدخول في مفاوضات مباشرة؟]]></description>
+            <link>https://www.bbc.com/arabic/articles/c6m2lp7mn4kro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/c6m2lp7mn4kro#7</guid>
+            <pubDate>Wed, 09 Dec 2026 19:50:11 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec34/live/96559340-f3ef-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[كيف تدخل في حالة التركيز التي تطمح لها وتنجز مهامك بسهولة أكبر؟]]></title>
+            <description><![CDATA[يربط علماء النفس حالة "التدفق الذهني"، التي تتميز بالتركيز الشديد والانغماس الكامل في أداء المهام، بتعزيز الإبداع والشعور بالسعادة وتحسين الصحة النفسية. ويمكن اتباع خمس طرق بسيطة للوصول إلى هذه الحالة وإنجاز المهام بسهولة أكبر.]]></description>
+            <link>https://www.bbc.com/arabic/articles/cwn70k33eldmo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/arabic/articles/cwn70k33eldmo#7</guid>
+            <pubDate>Thu, 03 Dec 2026 07:30:09 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/854f/live/05b134b0-eea5-11f1-99e5-ed5e82b27a6a.jpg"/>
+        </item>
+    </channel>
+</rss>

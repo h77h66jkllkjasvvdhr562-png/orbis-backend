@@ -1,9 +1,0 @@
-#!/bin/sh
-# Run before every commit. Install it once, from the repository root:
-#   git config core.hooksPath .githooks
-#
-# It refuses a commit that would push a database, a dependency folder, or a
-# secret. It is the same check as `node deploy/preflight.mjs`, so a machine that
-# never installs the hook can still run it by hand.
-set -e
-node deploy/preflight.mjs

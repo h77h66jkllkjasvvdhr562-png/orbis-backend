@@ -17,6 +17,7 @@ const userRoutes = require('./routes/users');
 const postRoutes = require('./routes/posts');
 const mediaRoutes = require('./routes/media');
 const backupRoutes = require('./routes/backup');
+const adminRoutes = require('./routes/admin');
 const notificationRoutes = require('./routes/notifications');
 const friendRoutes = require('./routes/friends');
 const searchRoutes = require('./routes/search');
@@ -169,6 +170,7 @@ app.use(subjectRoutes); // /subjects, /subjects/:slug — one page per type
 app.use(postRoutes); // /posts, /feed, /reels, /comments
 app.use(mediaRoutes); // /media
 app.use(backupRoutes); // /admin/backup
+app.use(adminRoutes); // /admin/repair
 
 app.use(notFoundHandler);
 app.use(errorHandler);

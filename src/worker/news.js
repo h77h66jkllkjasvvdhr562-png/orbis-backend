@@ -20,6 +20,36 @@ const regions = require('./regions');
 const interests = require('./interests');
 const judge = require('./judge');
 const clubstore = require('./clubstore');
+const textclean = require('./textclean');
+
+/**
+ * A picture for every card: the video's own thumbnail, or the outlet's own mark
+ * from the publisher's domain - never something invented here.
+ */
+const OUTLET_DOMAINS = {
+  'raseef22': 'raseef22.net',
+  'عرب 48': 'arab48.com',
+  'arab48': 'arab48.com',
+  'الجزيرة': 'aljazeera.net',
+  'bbc عربي': 'bbc.com',
+};
+
+function imageFor(item) {
+  if (item.thumbnailUrl) return item.thumbnailUrl;
+  if (item.source === 'youtube' && item.sourceId) return `https://i.ytimg.com/vi/${item.sourceId}/hqdefault.jpg`;
+  try {
+    const host = new URL(item.originalUrl).hostname.replace(/^www\./, '');
+    if (host && !/google\./.test(host)) return `https://www.google.com/s2/favicons?domain=${host}&sz=256`;
+  } catch (error) {
+    /* fall through to the outlet map */
+  }
+  // A Google News link carries no publisher host, so the outlet's own domain
+  // comes from the small map above rather than from the redirect URL.
+  const outlet = String(item.outlet || item.creatorName || '').trim().toLowerCase();
+  const mapped = OUTLET_DOMAINS[outlet];
+  if (mapped) return `https://www.google.com/s2/favicons?domain=${mapped}&sz=256`;
+  return null;
+}
 
 const MAX_AGE_HOURS = 24;
 
@@ -117,7 +147,12 @@ function judgeNews(item, ctx = {}) {
     return refuse('unsafe_content', `Refused: the headline carries ${unsafeHits.slice(0, 3).map((w) => `"${w}"`).join(', ')}, which this feed does not carry whatever the outlet.`, { evidence: { unsafeTerms: unsafeHits } });
   }
 
-  if (ageHours !== null && ageHours > maxAgeHours) {
+  // A channel's own upload is not an anonymous news item. It has an owner, a
+  // name and a link, and the desk already accepted the channel after the title
+  // test - so age and score rank it, they do not refuse it. The floor stays
+  // exactly where it was for a general feed, which is where the junk lives.
+  const fromChannel = Boolean(ctx.fromChannel);
+  if (!fromChannel && ageHours !== null && ageHours > maxAgeHours) {
     return refuse('stale_news', `Refused: published ${Math.round(ageHours)} hours ago. News older than ${maxAgeHours} hours is not news in a feed that refreshes every minute.`);
   }
 
@@ -137,12 +172,25 @@ function judgeNews(item, ctx = {}) {
   const breakdown = { local, freshness, outlet, interest: interest.bonus, prior: prior.bonus };
   const score = Math.max(0, Math.min(100, local + freshness + outlet + interest.bonus + prior.bonus));
 
-  if (score < cfg.minScore) {
+  if (!fromChannel && score < cfg.minScore) {
     return refuse(
       'not_worth_it',
       `Refused: allowed in but not worth a slot. Score ${score} of 100 (local ${local}, freshness ${freshness}, outlet ${outlet}, interest ${interest.bonus}, record ${prior.bonus}); the bar is ${cfg.minScore}.`,
       { score, breakdown, evidence: { ...evidence, interest: interest.why, prior: prior.why } }
     );
+  }
+
+  if (fromChannel && score < cfg.minScore) {
+    return {
+      decision: 'accept',
+      reasonCode: 'channel_upload_ranked_low',
+      reasonText: `Took it: ${item.outlet}'s own upload, ${Math.round(ageHours || 0)}h old, score ${score} of 100 - under the bar of ${cfg.minScore}, so it is ranked low rather than dropped. A channel the desk accepted is a source, not a candidate.`,
+      score,
+      breakdown,
+      region,
+      evidence: { ...evidence, interest: interest.why, prior: prior.why, floor: 'channel_upload' },
+      engine: 'rules',
+    };
   }
 
   return {
@@ -161,10 +209,14 @@ function judgeNews(item, ctx = {}) {
 function captionFor(item) {
   const lines = [item.title.trim()];
   if (item.description && item.description.length > 40) {
-    lines.push(item.description.slice(0, 220).trim());
+    let description = item.description.slice(0, 220).trim();
+    // A feed that repeats its headline as the first line of the description
+    // gives the reader the same sentence twice.
+    const title = item.title.trim();
+    if (description.startsWith(title)) description = description.slice(title.length).trim();
+    if (description.length > 40) lines.push(description);
   }
   lines.push(`المصدر: ${item.outlet}`);
-  lines.push(`اقرأ في ${item.outlet}`);
   return lines.join('\n').slice(0, 2000);
 }
 
@@ -202,12 +254,22 @@ function publishNews(item, decision, createPost) {
   const desk = publishModule.ensureDesk();
   const now = new Date().toISOString();
 
+  // The card says who published it, not who ran the pipeline.
+  const publisher = require('./publishers').ensurePublisher({
+    name: item.outlet || item.creatorName || 'مصدر',
+    avatarUrl: item.thumbnailUrl || null,
+  });
   const postId = createPost({
-    userId: desk.id,
+    userId: publisher.id,
     body: {
-      content: captionFor(item),
+      content: textclean.cleanText(captionFor(item), { max: 600 }),
       kind: 'post',
-      title: item.title.slice(0, 200),
+      mediaUrl: imageFor(item),
+      // A clip with a playable embed is a video, not a picture of one. The
+      // thumbnail stays in mediaUrl so the client has a poster frame too.
+      mediaType:
+        item.embedUrl || (item.source === 'youtube' && item.sourceId) ? 'video' : 'image',
+      title: textclean.cleanText(item.title, { max: 200 }),
       category: item.category || 'news',
       city: '',
       seriesName: 'أخبار',
@@ -231,8 +293,8 @@ function publishNews(item, decision, createPost) {
        decision, reason_code, reason_text, post_id, media_url, storage_key, size_bytes,
        hidden, club_id, velocity, first_seen_at, decided_at
      ) VALUES (
-       @id, @source, @source_id, @title, @creator_name, @creator_url, @original_url, '',
-       '', 0, @published_at, @region, @region_score, @quality_score,
+       @id, @source, @source_id, @title, @creator_name, @creator_url, @original_url, @embed_url,
+       @thumbnail_url, 0, @published_at, @region, @region_score, @quality_score,
        'published', @reason_code, @reason_text, @post_id, '', '', 0,
        0, @club_id, @velocity, @first_seen_at, @decided_at
      )`
@@ -246,6 +308,18 @@ function publishNews(item, decision, createPost) {
     creator_name: item.outlet || '',
     creator_url: '',
     original_url: item.originalUrl || '',
+    // Embed, never a copy: a platform that lets us show its player gets an
+    // embed URL here; one that does not gets an empty string and a plain link.
+    // Embed, never a copy. YouTube's embed URL is predictable from the video id,
+    // so a clip the desk publishes is always playable in the app.
+    embed_url:
+      item.embedUrl ||
+      (item.source === 'youtube' && item.sourceId ? `https://www.youtube.com/embed/${item.sourceId}` : ''),
+    // A card with no image is a blank in the scroll. YouTube serves a thumbnail
+    // at a predictable URL from the video id, so it never has to be missing.
+    thumbnail_url:
+      item.thumbnailUrl ||
+      (item.source === 'youtube' && item.sourceId ? `https://i.ytimg.com/vi/${item.sourceId}/hqdefault.jpg` : ''),
     published_at: item.publishedAt || null,
     region: decision.region.verdict,
     region_score: decision.region.score,
@@ -260,4 +334,4 @@ function publishNews(item, decision, createPost) {
   return { postId };
 }
 
-module.exports = { judgeNews, captionFor, publishNews, MAX_AGE_HOURS };
+module.exports = { judgeNews, captionFor, publishNews, imageFor, MAX_AGE_HOURS };

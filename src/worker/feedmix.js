@@ -18,7 +18,9 @@ const db = require('../db');
 const mixer = require('./mixer');
 const profile = require('./profile');
 
-const WINDOW = 90;
+// The window has to cover the shelf, not just the last hour of ingestion: at 90
+// the newest backfill batch owned every card and the older kinds never appeared.
+const WINDOW = 400;
 // How long an item is kept away from the reader who already saw it.
 const REPEAT_HOLD_HOURS = 24;
 
@@ -161,7 +163,10 @@ function page({ listPosts, getById, conditions, params, viewerId, limit, cursor,
 
   const nextCursor =
     remaining.length && windowOldest && newest
-      ? { c: windowOldest.created_at, i: windowOldest.id, n: newest.c, ni: newest.i, o: nextOffset, p: remaining }
+      // The cursor carries a short run of decided picks and an offset. Carrying
+      // every remaining pick made the cursor 14 KB with a 400-row window, and
+      // the next request came back 431 Request Header Fields Too Large.
+      ? { c: windowOldest.created_at, i: windowOldest.id, n: newest.c, ni: newest.i, o: nextOffset, p: remaining.slice(0, 40) }
       : null;
 
   return {

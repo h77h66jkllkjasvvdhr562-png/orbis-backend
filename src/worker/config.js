@@ -35,7 +35,10 @@ const worker = {
   enabled: bool(process.env.WORKER_ENABLED, true),
 
   // mock | youtube. One adapter swap, no other change.
-  source: (process.env.WORKER_SOURCE || 'mock').trim().toLowerCase(),
+  // Real sources by default. The mock catalogue exists to test the rules, and a
+  // build that serves it to a reader is a demo wearing a caption that says so.
+  // Tests set WORKER_SOURCE=mock explicitly; nothing else should.
+  source: (process.env.WORKER_SOURCE || 'youtube').trim().toLowerCase(),
 
   // Ahmed's rates: a video every two minutes, a news post every minute. Both are
   // ceilings; the caps below, not the interval, decide how much actually lands.

@@ -76,9 +76,83 @@ router.get(
     } catch (error) {
       mining = { error: String(error && error.message).slice(0, 120) };
     }
+    // Video platforms are a decision, not a gap. The status page says which are
+    // accepted and which were refused, with the reason, so nobody reads one
+    // platform as an oversight.
+    let platforms = null;
+    try {
+      platforms = { video: require('../worker/kindsources').VIDEO_PLATFORMS };
+    } catch (error) {
+      platforms = { error: String(error && error.message).slice(0, 120) };
+    }
+    // The shelf, as the deadline report needs it: what is held, by kind and by
+    // channel, and how long it lasts at the promised rate. A number that only
+    // exists in a message is a number nobody can check.
+    let shelf = null;
+    try {
+      const byKind = db
+        .prepare(
+          `SELECT p.category AS kind, COUNT(*) AS n
+             FROM worker_clips w JOIN posts p ON p.id = w.post_id
+            WHERE w.decision = 'published' AND w.hidden = 0 AND w.retired_at IS NULL
+            GROUP BY 1 ORDER BY n DESC`
+        )
+        .all();
+      const byChannel = db
+        .prepare(
+          `SELECT w.creator_name AS channel, COUNT(*) AS n
+             FROM worker_clips w JOIN posts p ON p.id = w.post_id
+            WHERE w.decision = 'published' AND w.hidden = 0 AND w.retired_at IS NULL
+            GROUP BY 1 ORDER BY n DESC LIMIT 15`
+        )
+        .all();
+      // A video is a video: the desk publishes channel uploads as posts with
+      // media, not as reels, so counting p.kind = 'reel' reported 42 while the
+      // shelf held nearly two hundred clips. Count what came from a video
+      // platform instead.
+      const reels = db
+        .prepare(
+          `SELECT COUNT(*) AS n FROM worker_clips w JOIN posts p ON p.id = w.post_id
+            WHERE w.decision = 'published' AND w.hidden = 0 AND w.retired_at IS NULL
+              AND (w.source IN ('youtube', 'youtube_live') OR p.kind = 'reel')`
+        )
+        .get().n;
+      // A long film is not a reel and a live card is not a recording, so neither
+      // counts toward the two-minute slot. Reporting one number for "videos"
+      // made the shelf look half again as deep as the slot it feeds.
+      const longForm = db
+        .prepare(
+          `SELECT COUNT(*) AS n FROM worker_clips w JOIN posts p ON p.id = w.post_id
+            WHERE w.decision = 'published' AND w.hidden = 0 AND w.retired_at IS NULL
+              AND p.category IN ('long_film', 'short_film')`
+        )
+        .get().n;
+      const liveCards = db
+        .prepare(
+          `SELECT COUNT(*) AS n FROM worker_clips w
+            WHERE w.decision = 'published' AND w.hidden = 0 AND w.retired_at IS NULL AND w.source = 'youtube_live'`
+        )
+        .get().n;
+      const forReels = reels - longForm - liveCards;
+      shelf = {
+        total: byKind.reduce((sum, row) => sum + row.n, 0),
+        videos: reels,
+        videosForTheTwoMinuteSlot: Math.max(0, forReels),
+        longForm,
+        liveCards,
+        hoursAtThirtyAnHour: Math.round((Math.max(0, forReels) / 30) * 10) / 10,
+        byKind,
+        byChannel,
+        note: 'Hours is what the shelf lasts at one video every two minutes before a repeat. Supply is a different number and is reported separately.',
+      };
+    } catch (error) {
+      shelf = { error: String(error && error.message).slice(0, 120) };
+    }
     res.json({
       ...worker.status(),
       mining,
+      platforms,
+      shelf,
       note:
         'Quota units are counted per day against the source budget. Storage is what the desk is responsible for now, not the whole bucket.',
     });

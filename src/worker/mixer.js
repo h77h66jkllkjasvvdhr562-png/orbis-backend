@@ -21,9 +21,13 @@ const RULES = {
   maxRunSameSubject: 2,
   // Balance across genres is a different measure from "no club twice in a row":
   // a scroll of nothing but news is as narrow as a scroll of nothing but football.
-  maxRunSameKind: 2,
+  // A kind change every couple of cards: with a shelf this varied, two of the
+  // same genre in a row is the most a reader should see before something else.
+  maxRunSameKind: 1,
   sameSubjectPenalty: 45,
   sameKindPenalty: 25,
+  // A two-kind cycle repeated is a rhythm, not a mix.
+  ababPenalty: 45,
   // Below this, an item is held back rather than poured in to fill a slot.
   minScore: 0,
 };
@@ -62,9 +66,44 @@ function order(pool, rules = RULES) {
         const item = remaining[i];
         const sameSubject = item.subjectId && item.subjectId === lastSubject;
         const sameKind = item.kind === lastKind;
+        // One live card near the top is a live card; two in the first few is a
+        // live block. A second one waits until the scroll is under way.
+        const liveAlready = out.some((placed) => placed.kind === 'live');
+        if (liveAlready && item.kind === 'live' && out.length < 5) continue;
+        // No kind more than twice in any ten cards: a quarter of a scroll is the
+        // ceiling the reader should feel, whatever the shelf's shape.
+        // Only while the kind cap is being honoured: if the relaxed pass also
+        // refused, nothing could be placed and the fallback would break the
+        // subject cap instead, which is the worse failure.
+        if (kindCap) {
+          const lastTen = out.slice(-10);
+          // News is the largest kind on the shelf and the plainest thing on the
+          // card, so it gets one card in ten rather than the general two.
+          const cap = item.kind === 'news' ? 1 : 2;
+          if (lastTen.filter((placed) => placed.kind === item.kind).length >= cap) continue;
+        }
         if (subjectCap && sameSubject && subjectRun >= rules.maxRunSameSubject) continue;
         if (kindCap && sameKind && kindRun >= rules.maxRunSameKind) continue;
-        const penalty = (sameSubject ? rules.sameSubjectPenalty : 0) + (sameKind ? rules.sameKindPenalty : 0);
+        // news, celebrity, news, celebrity for ten cards is varied in the count
+        // and monotonous to read. A third kind breaks the cycle when one exists.
+        const n = out.length;
+        const abab = n >= 3 && out[n - 2].kind === item.kind && out[n - 3].kind === out[n - 1].kind && out[n - 1].kind !== item.kind;
+        // A kind that has already taken more than a quarter of the scroll so far
+        // keeps losing ground: with one kind holding most of the shelf, the run
+        // caps alone still let it own every other card.
+        const kindSoFar = out.filter((placed) => placed.kind === item.kind).length;
+        const share = out.length >= 6 ? kindSoFar / out.length : 0;
+        const sharePenalty = share > 0.25 ? Math.round((share - 0.25) * 120) : 0;
+        // Most desk clips carry no quality score, so they tie, and a tie broken
+        // by recency hands the top of the scroll to whatever was ingested last.
+        // Counting what has already been placed breaks the tie by variety.
+        const spreadPenalty = kindSoFar * 8;
+        const penalty =
+          (sameSubject ? rules.sameSubjectPenalty : 0) +
+          (sameKind ? rules.sameKindPenalty : 0) +
+          (abab ? rules.ababPenalty || 25 : 0) +
+          sharePenalty +
+          spreadPenalty;
         const score = (Number(item.score) || 0) - penalty;
         if (score > bestValue) {
           bestValue = score;
@@ -78,6 +117,20 @@ function order(pool, rules = RULES) {
     // repeating a subject past its cap, the item is still placed but marked
     // `forced`, because that is a fact about the pool the reader should be able
     // to see in the numbers.
+    // A live card belongs near the top: it is the one thing in the feed that is
+    // happening now. Placed in the first three picks when the pool has one.
+    if (out.length < 3 && !out.some((item) => item.kind === 'live')) {
+      const liveIndex = remaining.findIndex((item) => item.kind === 'live');
+      if (liveIndex > -1) {
+        const [liveItem] = remaining.splice(liveIndex, 1);
+        lastKind = liveItem.kind;
+        kindRun = 1;
+        lastSubject = liveItem.subjectId || null;
+        subjectRun = liveItem.subjectId ? 1 : 0;
+        out.push({ ...liveItem, forced: false, mixedScore: Math.round(Number(liveItem.score) || 0) });
+        continue;
+      }
+    }
     let { bestIndex: best, bestValue: bestScore } = pick({ subjectCap: true, kindCap: true });
     if (best === null) ({ bestIndex: best, bestValue: bestScore } = pick({ subjectCap: true, kindCap: false }));
     // Everything left would break a cap: take the best of them rather than
@@ -124,7 +177,10 @@ function pool({ now = Date.now(), limit = 200 } = {}) {
     .map((row) => ({
       id: row.post_id,
       clipId: row.clip_id,
-      kind: kindOf({ clip_kind: row.category === 'news' ? 'news' : 'clip', category: row.category }),
+      // The desk's own genre is what the reader sees, so it is what the mixer
+      // must balance: comedy next to culture next to news, not three different
+      // kinds collapsed into one label called "clip".
+      kind: require('./kinds').kindOfCategory(row.category) || kindOf({ clip_kind: 'clip', category: row.category }),
       subjectId: row.subject_id,
       score: Number(row.score) || 0,
       title: row.title,

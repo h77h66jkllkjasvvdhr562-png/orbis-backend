@@ -73,7 +73,7 @@ function harvest({ limit = 300, now = Date.now() } = {}) {
   ensureTable();
   const rows = db
     .prepare(
-      `SELECT p.category AS kind, p.title AS title, w.title AS clip_title
+      `SELECT p.category AS kind, p.title AS title, w.title AS clip_title, w.creator_name AS creator
          FROM worker_clips w
          JOIN posts p ON p.id = w.post_id
         WHERE w.decision = 'published'
@@ -87,6 +87,19 @@ function harvest({ limit = 300, now = Date.now() } = {}) {
   const seen = new Map();
   for (const row of rows) {
     const kind = row.kind || '';
+    // A byline or a quoted reporter is a subject with a name, and reporters
+    // appear in every kind's items - news, arts, football alike - so the
+    // creator name is harvested alongside the text, tagged as journalism.
+    const byline = String(row.creator || '').trim();
+    if (byline) {
+      const words2 = words(byline).filter(isName);
+      const name = words2.slice(0, 3).join(' ');
+      if (name && words2.length) {
+        const entry = seen.get(name) || { kind: 'journalism', hits: 0 };
+        entry.hits += 1;
+        seen.set(name, entry);
+      }
+    }
     const text = `${row.clip_title || ''} ${row.title || ''}`;
     const list = words(text);
     const unique = new Set();
@@ -147,6 +160,13 @@ module.exports = { harvest, report, resolveCandidates, searchChannel, channelFee
  * channel is then proven the usual way - its Atom feed answers, it has recent
  * uploads, and its own title matches the name it was found under.
  */
+// Words that are channel furniture rather than a subject: a channel literally
+// called "Official" or "TV" passes a phrase test and means nothing.
+const GENERIC_NAMES = new Set([
+  'official', 'channel', 'tv', 'hd', 'live', 'news', 'video', 'music',
+  'قناه', 'قناة', 'تلفزيون', 'بث', 'مباشر', 'اخبار', 'أخبار', 'فيديو', 'الرئيس',
+]);
+
 const KIND_OF = new Set([
   'news', 'comedy', 'art', 'celebrity', 'culture', 'religion', 'cartoon',
   'horror', 'mystery', 'short_film', 'long_film',
@@ -246,6 +266,11 @@ async function resolveCandidates({ budget = 10, now = Date.now(), pauseMs = 800 
     summary.attempted += 1;
     const mark = (state, detail) =>
       db.prepare('UPDATE channel_candidates SET state = ?, detail = ?, last_at = ? WHERE name = ?').run(state, detail, stamp, candidate.name);
+    if (GENERIC_NAMES.has(tokens(candidate.name).join(' ')) || (tokens(candidate.name).length === 1 && GENERIC_NAMES.has(tokens(candidate.name)[0]))) {
+      summary.rejected += 1;
+      mark('rejected', 'generic_name: a channel word, not a subject');
+      continue;
+    }
     try {
       const found = await searchChannel(candidate.name);
       if (!found.ok) {
@@ -256,6 +281,16 @@ async function resolveCandidates({ budget = 10, now = Date.now(), pauseMs = 800 
       }
       const feed = await channelFeed(found.channelId);
       if (!feed.ok) {
+        // A 5xx is the platform throttling us, not a verdict on the channel.
+        // Marking it rejected would burn a good candidate for a temporary
+        // failure, so it stays pending and waits for the next cycle.
+        const transient = Number(feed.status) >= 500;
+        if (transient) {
+          summary.deferred = (summary.deferred || 0) + 1;
+          mark('pending', `retry_feed_${feed.status}`);
+          await sleep(pauseMs * 4);
+          continue;
+        }
         summary.rejected += 1;
         mark('rejected', `feed_${feed.status || 'empty'}`);
         await sleep(pauseMs);
@@ -269,6 +304,24 @@ async function resolveCandidates({ budget = 10, now = Date.now(), pauseMs = 800 
       if (!standing) {
         summary.rejected += 1;
         mark('rejected', channelTitle ? `title_not_subject: ${channelTitle}` : 'no_title');
+        await sleep(pauseMs);
+        continue;
+      }
+      // Re-finding a channel the desk already holds costs a request and teaches
+      // nothing. Say so and move on.
+      const held = db.prepare('SELECT kind, label FROM kind_sources WHERE channel_id = ?').get(found.channelId);
+      if (held) {
+        mark('already_held', `already in ${held.kind} as ${held.label}`);
+        summary.alreadyHeld = (summary.alreadyHeld || 0) + 1;
+        await sleep(pauseMs);
+        continue;
+      }
+      // A channel that answered and has published nothing for a fortnight is
+      // dormant, which is a different thing from working: the podcast lesson.
+      const freshest = feed.items.length ? Math.max(...feed.items) : 0;
+      if (!freshest || now - freshest > 14 * 24 * 3600 * 1000) {
+        summary.rejected += 1;
+        mark('rejected', 'dormant: nothing in 14 days');
         await sleep(pauseMs);
         continue;
       }

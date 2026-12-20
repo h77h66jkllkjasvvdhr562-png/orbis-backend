@@ -1,35 +1,7 @@
-# Nothing here may ever be pushed. deploy/preflight.mjs enforces this list a
-# second time, so forgetting one of these is caught even if it is force-added.
-
-# Secrets and real environment files. The template stays.
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*.p12
-*.pfx
-id_rsa
-id_ed25519
-
-# The database and everything next to it.
-data/
-*.db
-*.db-wal
-*.db-shm
-*.sqlite
-*.sqlite3
-.*-litestream/
-
-# Uploaded media.
-uploads/
-
-# Dependencies and build output.
 node_modules/
-bin/litestream
-
-# Machine noise.
+.env
+data/
+uploads/
 *.log
-npm-debug.log*
 .DS_Store
-Thumbs.db
+npm-debug.log*

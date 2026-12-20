@@ -1,0 +1,45 @@
+# Fly.io deployment for the Orbis backend.
+#
+# One machine, one volume. The volume holds the SQLite database AND the uploads
+# folder (uploads live inside the data volume on Fly, so one volume covers both
+# and they can never be split across two mounts by accident).
+#
+# The app name is the one thing to change: either edit `app` below or pass
+# `fly deploy --app <your-app-name>`.
+
+app = "orbis-backend"
+primary_region = "fra"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  NODE_ENV = "production"
+  PORT = "4000"
+  DB_PATH = "/app/data/orbis.db"
+  UPLOAD_DIR = "/app/data/uploads"
+  TRUST_PROXY = "1"
+
+[[mounts]]
+  source = "orbis_data"
+  destination = "/app/data"
+
+[http_service]
+  internal_port = 4000
+  force_https = true
+  # Keep one machine running: SQLite is a single-writer database and a cold start
+  # on every request would add seconds to the first call of the day.
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    grace_period = "10s"
+    interval = "30s"
+    method = "GET"
+    path = "/health"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

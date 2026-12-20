@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:sy="http://purl.org/rss/modules/syndication/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dwsyn="http://rss.dw.com/syndication/dwsyn/">
+ <channel rdf:about="https://rss.dw.com/syndication/feeds/rss-ar-all.1125.rdf">
+  <description>Deutsche Welle: DW-WORLD.DE</description>
+  <link>https://www.dw.com/arabic/?maca=ara-rss-ar-all-1125-rdf</link>
+  <title>Deutsche Welle: DW-WORLD.DE</title>
+  <sy:updatePeriod>hourly</sy:updatePeriod>
+  <sy:updateFequency>4</sy:updateFequency>
+  <sy:updateBase>2002-05-01T00:00:00Z</sy:updateBase>
+  <dc:date>2026-12-19T23:07:49Z</dc:date>
+  <image rdf:resource="https://rss.dw.com/images/DW-L-RGB_whitebg.png"/>
+  <items>
+   <rdf:Seq>
+    <rdf:li rdf:resource="https://www.dw.com/ar/برلين-تحي-ذكرى-هجوم-سوق-عيد-الميلاد-وشتاينماير-ينتقد-إخفاق-الدولة/a-80267122?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/رئيس-الإمارات-ورئيس-وزراء-إسرائيل-يبحثان-هاتفيا-العلاقات-الثنائية/live-80235265?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/واشنطن-تجيز-بيع-أسلحة-أمريكية-لإسرائيل-بنحو-سبعة-مليارات-دولار/a-80267025?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/الصليب-الأحمر-يدعو-برلين-لاتخاذ-تدابير-إنسانية-وقائية-تحسباً-لحرب/a-80266980?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/معركة-التفوق-التكنولوجي-خيارات-واشنطن-لإغلاق-بوابة-الرقائق-أمام-الصين/a-80239737?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/ألمانيا-تدخل-أمني-نادر-لترحيل-عائلة-عراقية-من-كنيسة-يثير-انتقادات/a-80266755?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/مختبرات-بلا-علماء؟-الذكاء-الاصطناعي-يقود-ثورة-الاكتشافات-العلمية/a-80265682?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/ميرتس-في-ذكرى-هجوم-برلين-أسواق-عيد-الميلاد-جزء-من-ثقافتنا/a-80266226?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/هل-يحمي-تقليل-السكر-في-سنوات-الطفولة-من-السرطان-في-الكبر؟/a-80250630?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/منظمة-برو-أزول-تحذر-من-سحب-الحماية-من-اللاجئين-السوريين-في-ألمانيا/a-80266032?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/الكوكايين-للجميع-لماذا-يرتفع-استهلاكه-على-مستوى-العالم؟/a-80228745?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/رغم-صموده-اقتصاد-إيران-يواجه-اختبارا-صعبا-مع-تراجع-عائدات-النفط/a-80265775?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/بفارق-كبير-الإسلامويون-يتصدرون-قائمة-المصنفين-خطرين-أمنيا-في-ألمانيا/a-80265582?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/فيروس-غامض-ينتقل-من-الأبقار-إلى-البشر-ماذا-يحدث-في-القارة-الأوروبية؟/a-80254815?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/هجوم-سوق-عيد-الميلاد-عام-2016-في-برلين-عشر-سنوات-من-الحزن/a-80261574?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/المغرب-وإسبانيا-في-كوريا-الجنوبية-سباق-تسلح-أم-صدفة-بحتة؟/a-80263609?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/طالب-بلا-دراسة-الذكاء-الاصطناعي-يحصل-على-شهادة-جامعية/a-80252724?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/تحقيق-مع-ميتا-بعد-اتهامات-لـ-ميوز-بالوصول-إلى-رسائل-واتساب/a-80235157?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/حزب-البديل-يربك-المشهد-الإعلامي-الألماني-بإلغاء-اتفاقيات-حكومية/a-80260395?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/لغز-رياضي-صمد-33-عاما-الذكاء-الاصطناعي-يفك-شفرته/a-80258833?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/حركة-أصحاب-اليمين-الإرهابية-خيوط-تقود-إلى-شبكة-الظل-الإيرانية/a-80232223?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/الشرع-وآيزنكوت-أمام-اختبار-التاريخ-سلام-الشجعان-أم-فرصة-ضائعة-أخرى؟/a-80247246?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/لون-البول-وعدد-مرات-التبول-ماذا-يحاول-جسمك-إخبارك؟/a-80207950?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/فوق-براكين-الأنديز-عقرب-جديد-يثير-فضول-العلماء/a-80203710?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/جيل-الذكاء-الاصطناعي-أطفال-يفكرون-أقل-ويثقون-بالآلة-أكثر/a-80188882?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/هل-يشكل-الغاز-المسيل-للدموع-خطرا-خاصا-على-صحة-النساء؟/a-80177445?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/خلل-جديد-يضع-واتساب-وإنستغرام-وفيسبوك-خارج-الخدمة-مؤقتا/a-80219074?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/أول-مولود-على-المريخ؟-مخاطر-صادمة-تهدد-الحلم/a-80203028?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/يمين-أم-يسار-لماذا-يفضل-معظم-البشر-استخدام-اليد-اليمنى؟/a-80209481?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/رويا-كريمي-من-زواج-قسري-في-أفغانستان-إلى-بطولة-كمال-الأجسام/a-80166676?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/إزالة-الجليد-عن-السيارة-حيل-مفيدة-ومخالفات-مكلفة/a-80158230?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/لامين-يامال-والحقيبة-الوردية-لماذا-أثارت-إطلالته-كل-هذا-الجدل؟/a-80192904?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/كيف-تعزز-الموسيقى-صحة-الدماغ؟/a-80168325?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/فقر-الدورة-الشهرية-ضريبة-الفوط-الصحية-تشعل-الجدل-في-مصر/a-80179689?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/صراصير-مُزوَّدة-بتكنولوجيا-سيبرانية-قد-تُنقذ-حياة-البشر/a-80157042?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/قبل-انطلاق-كأس-العالم-هل-وقعت-البوندسليغا-النسائية-في-فخ-التسلل؟/a-80128026?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/عكيد-كابايل-بطل-العالم-الألماني-للملاكمة-في-الوزن-الثقيل-ذو-جذور-كردية/a-80106055?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/ألمانيا-تمجيد-هتلر-أمام-الكاميرا-ينتهي-بإدانة-هتلر-هولندا-والحكم-عليه-بالسجن-والغرامة/a-80086737?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/من-الفتى-الذهبي-إلى-موضع-شك-إصابات-موسيالا-تثير-أسئلة-صعبة-داخل-بايرن/a-80084839?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/معركة-الأصوات-والنفوذ-من-يظفر-برئاسة-الفيفا؟/a-80001124?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/في-بلاك-فرايداي-لا-تدع-حمى-التخفيضات-تحرق-محفظتك/a-80002466?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/رغم-التجديد-حتى-2030-رحيل-حسام-حسن-وتكليف-علي-ماهر-بقيادة-الفراعنة/a-79888111?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/صلاح-مانيا-تركيا-تصاب-بهوس-محمد-صلاح/a-79883873?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/ورطة-حسام-حسن-صراع-الزوجات-وصلاح-والفيفا-يفتح-باب-الرحيل-عن-منتخب-مصر/a-79874447?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/ارتجاج-القلب-عندما-تكون-لحظة-الضربة-أخطر-من-قوتها/a-79851607?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/ميركل-توجه-رسالة-مؤثرة-لمدرب-بايرن-ميونخ-كومباني-بعد-وعكته-الصحية/a-79814850?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/وداعا-للعنة-هاري-كين-يبلغ-قمة-المجد-الكروي/a-79774131?maca=ara-rss-ar-all-1125-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/ar/سيارات-تتحول-إلى-أسلحة-هجمات-دهس-دامية-في-ألمانيا/a-78121637?maca=ara-rss-ar-all-1125-rdf"/>
+   </rdf:Seq>
+  </items>
+ </channel>
+ <image rdf:about="https://rss.dw.com/images/DW-L-RGB_whitebg.png">
+  <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
+  <link>https://www.dw.com/arabic/?maca=ara-rss-ar-all-1125-rdf</link>
+  <title>DW</title>
+  <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
+ </image>
+ <item rdf:about="https://www.dw.com/ar/برلين-تحي-ذكرى-هجوم-سوق-عيد-الميلاد-وشتاينماير-ينتقد-إخفاق-الدولة/a-80267122?maca=ara-rss-ar-all-1125-rdf">
+  <title>برلين تحي ذكرى هجوم سوق عيد الميلاد وشتاينماير ينتقد &quot;إخفاق الدولة&quot;</title>
+  <link>https://www.dw.com/ar/برلين-تحي-ذكرى-هجوم-سوق-عيد-الميلاد-وشتاينماير-ينتقد-إخفاق-الدولة/a-80267122?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>بعد عشر سنوات على هجوم سوق عيد الميلاد في برلين، أحيت ألمانيا ذكرى الضحايا الثلاثة عشر وسط تأكيدات رسمية بمواصلة دعم ذويهم وتعزيز الأمن. لكن جراح الهجوم لا تزال حاضرة، ومعها تساؤلات بشأن إخفاقات الدولة.</description>
+  <dc:date>2026-12-19T22:42:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80267122</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/رئيس-الإمارات-ورئيس-وزراء-إسرائيل-يبحثان-هاتفيا-العلاقات-الثنائية/live-80235265?maca=ara-rss-ar-all-1125-rdf">
+  <title>رئيس الإمارات ورئيس وزراء إسرائيل يبحثان هاتفيا العلاقات الثنائية</title>
+  <link>https://www.dw.com/ar/رئيس-الإمارات-ورئيس-وزراء-إسرائيل-يبحثان-هاتفيا-العلاقات-الثنائية/live-80235265?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>أجرى رئيس الإمارات محمد بن زايد اتصالا هاتفيا مع رئيس حكومة إسرائيل غادي آيزنكوت ناقش خلاله العلاقات الثنائية. من جانبه أعرب آيزنكوت عن تقديره لبن زايد و&quot;لقراره التاريخي بتوقيع اتفاقيات أبراهام&quot;.</description>
+  <dc:date>2026-12-19T22:19:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80235265</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/واشنطن-تجيز-بيع-أسلحة-أمريكية-لإسرائيل-بنحو-سبعة-مليارات-دولار/a-80267025?maca=ara-rss-ar-all-1125-rdf">
+  <title>واشنطن تجيز بيع أسلحة أمريكية لإسرائيل بنحو سبعة مليارات دولار</title>
+  <link>https://www.dw.com/ar/واشنطن-تجيز-بيع-أسلحة-أمريكية-لإسرائيل-بنحو-سبعة-مليارات-دولار/a-80267025?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>ذكرت تقارير صحفية نقلا عن مسؤولين أمريكيين أن إدارة ترامب تعتزم إرسال أسلحة، معظمها هجومية، بنحو 7 مليارات دولار &quot;لتجديد مخزونات إسرائيل العسكرية بعد سنوات من الدفاع عن نفسها&quot;، وذلك على الرغم من معارضة نواب في الكونغرس.</description>
+  <dc:date>2026-12-19T19:50:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80267025</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/الصليب-الأحمر-يدعو-برلين-لاتخاذ-تدابير-إنسانية-وقائية-تحسباً-لحرب/a-80266980?maca=ara-rss-ar-all-1125-rdf">
+  <title>الصليب الأحمر يدعو برلين لاتخاذ تدابير إنسانية وقائية تحسباً لحرب</title>
+  <link>https://www.dw.com/ar/الصليب-الأحمر-يدعو-برلين-لاتخاذ-تدابير-إنسانية-وقائية-تحسباً-لحرب/a-80266980?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>بينما تعزز ألمانيا قدراتها العسكرية، تحذر ميريانا سبولياريتش رئيسة اللجنة الدولية للصليب الأحمر من إهمال حماية المدنيين والاستعداد لتداعيات أي حرب محتملة منتقدة تقليص برلين مساعداتها الإنسانية رغم تصاعد النزاعات عالمياً.</description>
+  <dc:date>2026-12-19T19:46:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80266980</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/معركة-التفوق-التكنولوجي-خيارات-واشنطن-لإغلاق-بوابة-الرقائق-أمام-الصين/a-80239737?maca=ara-rss-ar-all-1125-rdf">
+  <title>معركة التفوق التكنولوجي: خيارات واشنطن لإغلاق بوابة الرقائق أمام الصين</title>
+  <link>https://www.dw.com/ar/معركة-التفوق-التكنولوجي-خيارات-واشنطن-لإغلاق-بوابة-الرقائق-أمام-الصين/a-80239737?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>كيف تصل رقائق إنفيديا المتطورة للذكاء الاصطناعي إلى الصين رغم القيود الأمريكية على تصديرها؟ DW تتقصى ثغرات سلاسل التوريد ومسارات التهريب لتسلط الضوء على جهود واشنطن لسد منافذ الصين للوصول إلى هذه التكنولوجيا.</description>
+  <dc:date>2026-12-19T18:54:00Z</dc:date>
+  <dc:subject>علوم وتكنولوجيا</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80239737</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/ألمانيا-تدخل-أمني-نادر-لترحيل-عائلة-عراقية-من-كنيسة-يثير-انتقادات/a-80266755?maca=ara-rss-ar-all-1125-rdf">
+  <title>ألمانيا.. تدخل أمني نادر لترحيل عائلة عراقية من كنيسة يثير انتقادات</title>
+  <link>https://www.dw.com/ar/ألمانيا-تدخل-أمني-نادر-لترحيل-عائلة-عراقية-من-كنيسة-يثير-انتقادات/a-80266755?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في سابقة ضمن الكنيسة الإنجيلية في ويستفاليا، دخلت قوات الأمن ملاذاً كنسياً لترحيل عائلة عراقية إلى ليتوانيا. وبينما تتهم الكنيسة السلطات بانتهاك حمايتها الرعوية، تدافع السلطات عن الإجراء. فما حدود &quot;اللجوء الكنسي&quot;؟</description>
+  <dc:date>2026-12-19T17:03:00Z</dc:date>
+  <dc:subject>هجرة ولجوء</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80266755</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/مختبرات-بلا-علماء؟-الذكاء-الاصطناعي-يقود-ثورة-الاكتشافات-العلمية/a-80265682?maca=ara-rss-ar-all-1125-rdf">
+  <title>مختبرات بلا علماء؟ الذكاء الاصطناعي يقود ثورة الاكتشافات العلمية!</title>
+  <link>https://www.dw.com/ar/مختبرات-بلا-علماء؟-الذكاء-الاصطناعي-يقود-ثورة-الاكتشافات-العلمية/a-80265682?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في تحول مدهش في أساليب البحث العلمي، تتجه مختبرات حول العالم إلى توظيف الذكاء الاصطناعي والروبوتات في تصميم التجارب وتنفيذها وتحليلها. وقد تختصر هذه الخطوة سنوات من البحث، وتفتح الباب أمام ابتكارات متعددة في زمن قياسي.</description>
+  <dc:date>2026-12-19T15:56:00Z</dc:date>
+  <dc:subject>علوم وتكنولوجيا</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80265682</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/ميرتس-في-ذكرى-هجوم-برلين-أسواق-عيد-الميلاد-جزء-من-ثقافتنا/a-80266226?maca=ara-rss-ar-all-1125-rdf">
+  <title>ميرتس في ذكرى هجوم برلين: أسواق عيد الميلاد جزء من ثقافتنا</title>
+  <link>https://www.dw.com/ar/ميرتس-في-ذكرى-هجوم-برلين-أسواق-عيد-الميلاد-جزء-من-ثقافتنا/a-80266226?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>بعد عشر سنوات على الهجوم الإرهابي الذي أودى بحياة 13 شخصاً في سوق لعيد الميلاد ببرلين، يستذكر المستشار الألماني فريدريش ميرتس الضحايا، مؤكداً التزام حكومته بضمان أمن أسواق الميلاد.</description>
+  <dc:date>2026-12-19T14:18:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80266226</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/هل-يحمي-تقليل-السكر-في-سنوات-الطفولة-من-السرطان-في-الكبر؟/a-80250630?maca=ara-rss-ar-all-1125-rdf">
+  <title>هل يحمي تقليل السكر في سنوات الطفولة من السرطان في الكبر؟</title>
+  <link>https://www.dw.com/ar/هل-يحمي-تقليل-السكر-في-سنوات-الطفولة-من-السرطان-في-الكبر؟/a-80250630?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>تقليل استهلاك السكر خلال الحمل والسنوات الأولى من حياة الطفل قد يترك آثارا صحية إيجابية تمتد لعقود، ويسهم في خفض خطر الإصابة بالسمنة والسكري، وربما بعض أنواع السرطان.</description>
+  <dc:date>2026-12-19T14:06:00Z</dc:date>
+  <dc:subject>صحة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80250630</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/منظمة-برو-أزول-تحذر-من-سحب-الحماية-من-اللاجئين-السوريين-في-ألمانيا/a-80266032?maca=ara-rss-ar-all-1125-rdf">
+  <title>منظمة &quot;برو أزول&quot; تحذر من سحب الحماية من اللاجئين السوريين في ألمانيا</title>
+  <link>https://www.dw.com/ar/منظمة-برو-أزول-تحذر-من-سحب-الحماية-من-اللاجئين-السوريين-في-ألمانيا/a-80266032?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>قد يجد آلاف السوريين في ألمانيا أنفسهم أمام مستقبل مجهول، مع تصاعد النقاش بشأن إعادتهم إلى بلادهم، واحتمال فقدان تصاريح الإقامة والعمل، منظمة &quot;برو أزول&quot; تحذر من سحب الحماية والإقامة من اللاجئين السوريين.</description>
+  <dc:date>2026-12-19T12:21:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80266032</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/الكوكايين-للجميع-لماذا-يرتفع-استهلاكه-على-مستوى-العالم؟/a-80228745?maca=ara-rss-ar-all-1125-rdf">
+  <title>الكوكايين للجميع! لماذا يرتفع استهلاكه على مستوى العالم؟</title>
+  <link>https://www.dw.com/ar/الكوكايين-للجميع-لماذا-يرتفع-استهلاكه-على-مستوى-العالم؟/a-80228745?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>لم يسبق في تاريخ العالم أن تم إنتاج واستهلاك ومصادرة مثل هذه الكميات من الكوكايين. وتواجه المدن الكبرى في أوروبا مشكلة تزايد استهلاك المخدرات وتجارتها العلنية، بينما تسعى الأوساط السياسية جاهدة لإيجاد حلول.</description>
+  <dc:date>2026-12-19T11:55:00Z</dc:date>
+  <dc:subject>ثقافة ومجتمع</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80228745</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/رغم-صموده-اقتصاد-إيران-يواجه-اختبارا-صعبا-مع-تراجع-عائدات-النفط/a-80265775?maca=ara-rss-ar-all-1125-rdf">
+  <title>رغم صموده.. اقتصاد إيران يواجه اختبارا صعبا مع تراجع عائدات النفط</title>
+  <link>https://www.dw.com/ar/رغم-صموده-اقتصاد-إيران-يواجه-اختبارا-صعبا-مع-تراجع-عائدات-النفط/a-80265775?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>رغم الحصار الأمريكي وتراجع عائدات النفط، يواصل الاقتصاد الإيراني العمل عبر الإنتاج المحلي والتجارة البرية، لكنه يواجه ضغوطا متزايدة مع انكماش النشاط الاقتصادي وارتفاع التضخم وتآكل القدرة الشرائية للمواطنين.</description>
+  <dc:date>2026-12-19T10:28:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80265775</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/بفارق-كبير-الإسلامويون-يتصدرون-قائمة-المصنفين-خطرين-أمنيا-في-ألمانيا/a-80265582?maca=ara-rss-ar-all-1125-rdf">
+  <title>بفارق كبير.. الإسلامويون يتصدرون قائمة المصنفين خطرين أمنيا في ألمانيا</title>
+  <link>https://www.dw.com/ar/بفارق-كبير-الإسلامويون-يتصدرون-قائمة-المصنفين-خطرين-أمنيا-في-ألمانيا/a-80265582?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>تكشف بيانات حديثة للشرطة الجنائية الألمانية استمرار تصدر الإسلامويين قائمة الأشخاص المصنفين خطرين أمنيا، بفارق كبير عن اليمين واليسار المتطرفين، بالتزامن مع إحياء ذكرى الهجوم الإرهابي على سوق عيد الميلاد في برلين.</description>
+  <dc:date>2026-12-19T08:16:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80265582</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/فيروس-غامض-ينتقل-من-الأبقار-إلى-البشر-ماذا-يحدث-في-القارة-الأوروبية؟/a-80254815?maca=ara-rss-ar-all-1125-rdf">
+  <title>فيروس غامض ينتقل من الأبقار إلى البشر.. ماذا يحدث في القارة الأوروبية؟</title>
+  <link>https://www.dw.com/ar/فيروس-غامض-ينتقل-من-الأبقار-إلى-البشر-ماذا-يحدث-في-القارة-الأوروبية؟/a-80254815?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في تطور يقرع جرس الإنذار، خرج فيروس كان يقتصر انتشاره على الماشية إلى دائرة الإصابات البشرية، بعد تسجيل أول وفاة بشرية به على مستوى العالم . بالتزامن مع رصد مؤشرات على الإصابة به في ألمانيا، ما يطرح تساؤلات عن خطورته.</description>
+  <dc:date>2026-12-19T06:56:00Z</dc:date>
+  <dc:subject>صحة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80254815</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/هجوم-سوق-عيد-الميلاد-عام-2016-في-برلين-عشر-سنوات-من-الحزن/a-80261574?maca=ara-rss-ar-all-1125-rdf">
+  <title>هجوم سوق عيد الميلاد عام 2016 في برلين.. عشر سنوات من الحزن</title>
+  <link>https://www.dw.com/ar/هجوم-سوق-عيد-الميلاد-عام-2016-في-برلين-عشر-سنوات-من-الحزن/a-80261574?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>القتلى: 13. الجرحى: 67. سلاح الجريمة: شاحنة مسروقة. المكان: سوق عيد الميلاد. الجاني: إسلاموي متطرف. لا تزال تداعيات الهجوم الذي وقع في ساحة بريتشايد بلاتس محسوسة حتى الآن.</description>
+  <dc:date>2026-12-19T06:55:00Z</dc:date>
+  <dc:subject>ثقافة ومجتمع</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80261574</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/المغرب-وإسبانيا-في-كوريا-الجنوبية-سباق-تسلح-أم-صدفة-بحتة؟/a-80263609?maca=ara-rss-ar-all-1125-rdf">
+  <title>المغرب وإسبانيا في كوريا الجنوبية.. سباق تسلح أم صدفة بحتة؟</title>
+  <link>https://www.dw.com/ar/المغرب-وإسبانيا-في-كوريا-الجنوبية-سباق-تسلح-أم-صدفة-بحتة؟/a-80263609?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>زيارة وُصفت بـ &quot;الخاصة&quot; لملك المغرب إلى كوريا الجنوبية تثير تكهنات حول صفقات سلاح محتملة، خاصة وأنها تزامنت مع زيارة أخرى لوزيرة الدفاع الإسبانية إلى سيول.. مؤشر على تسابق بين مدريد والرباط على السلاح الكوري؟</description>
+  <dc:date>2026-12-18T18:28:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80263609</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/طالب-بلا-دراسة-الذكاء-الاصطناعي-يحصل-على-شهادة-جامعية/a-80252724?maca=ara-rss-ar-all-1125-rdf">
+  <title>طالب بلا دراسة.. الذكاء الاصطناعي يحصل على شهادة جامعية!</title>
+  <link>https://www.dw.com/ar/طالب-بلا-دراسة-الذكاء-الاصطناعي-يحصل-على-شهادة-جامعية/a-80252724?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في تجربة تطرح تساؤلات حقيقة عن مستقبل التعليم الجامعي، تمكن شاب من الحصول على شهادة جامعية كاملة من دون أن يدرس أو يؤدي الامتحانات بنفسه، بعدما استعان بوكيل ذكاء اصطناعي. فكيف نجح في خداع الجميع؟</description>
+  <dc:date>2026-12-18T17:07:00Z</dc:date>
+  <dc:subject>علوم وتكنولوجيا</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80252724</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/تحقيق-مع-ميتا-بعد-اتهامات-لـ-ميوز-بالوصول-إلى-رسائل-واتساب/a-80235157?maca=ara-rss-ar-all-1125-rdf">
+  <title>تحقيق مع ميتا بعد اتهامات لـ&quot;ميوز&quot; بالوصول إلى رسائل واتساب</title>
+  <link>https://www.dw.com/ar/تحقيق-مع-ميتا-بعد-اتهامات-لـ-ميوز-بالوصول-إلى-رسائل-واتساب/a-80235157?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>وكيل ذكي جديد من ميتا يدخل عالم التواصل الاجتماعي، بقدرات مدعومة بالذكاء الاصطناعي. فهل نحن أمام تحول جذري في طريقة تفاعلنا مع المنصات الرقمية؟</description>
+  <dc:date>2026-12-18T14:22:00Z</dc:date>
+  <dc:subject>منوعات</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80235157</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/حزب-البديل-يربك-المشهد-الإعلامي-الألماني-بإلغاء-اتفاقيات-حكومية/a-80260395?maca=ara-rss-ar-all-1125-rdf">
+  <title>حزب &quot;البديل&quot; يربك المشهد الإعلامي الألماني بإلغاء اتفاقيات حكومية</title>
+  <link>https://www.dw.com/ar/حزب-البديل-يربك-المشهد-الإعلامي-الألماني-بإلغاء-اتفاقيات-حكومية/a-80260395?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في خطوة قد تهز المشهد الإعلامي الألماني كلف برلمان ولاية ساكسونيا-أنهالت حكومة الولاية التي يقودها حزب &quot;البديل&quot; بإنهاء الاتفاقيات الحكومية الخاصة بالإعلام والبث، ما يضع مستقبل السياسة الإعلامية في البلاد أمام منعطف حاسم.</description>
+  <dc:date>2026-12-18T13:45:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80260395</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/لغز-رياضي-صمد-33-عاما-الذكاء-الاصطناعي-يفك-شفرته/a-80258833?maca=ara-rss-ar-all-1125-rdf">
+  <title>لغز رياضي صمد 33 عاما.. الذكاء الاصطناعي يفك شفرته!</title>
+  <link>https://www.dw.com/ar/لغز-رياضي-صمد-33-عاما-الذكاء-الاصطناعي-يفك-شفرته/a-80258833?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>أعلنت شركة &quot;أوبن إيه آي&quot; توصلها، باستخدام الذكاء الاصطناعي، إلى برهان لحل حدسية بيل، إحدى أبرز المسائل الرياضية التي حيرت العلماء لأكثر من ثلاثة عقود. فكيف تعامل الذكاء الاصطناعي مع لغز رياضي ظل عالقا منذ عام 1993؟</description>
+  <dc:date>2026-12-18T12:08:00Z</dc:date>
+  <dc:subject>منوعات</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80258833</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/حركة-أصحاب-اليمين-الإرهابية-خيوط-تقود-إلى-شبكة-الظل-الإيرانية/a-80232223?maca=ara-rss-ar-all-1125-rdf">
+  <title>حركة &quot;أصحاب اليمين&quot; الإرهابية.. خيوط تقود إلى شبكة الظل الإيرانية</title>
+  <link>https://www.dw.com/ar/حركة-أصحاب-اليمين-الإرهابية-خيوط-تقود-إلى-شبكة-الظل-الإيرانية/a-80232223?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>حركة أصحاب اليمين الإسلامية هي جماعة إرهابية متهمة بسلسلة من الهجمات الإرهابية في أوروبا، مثل حرق معابد واستهداف مدارس وجمعيات يهودية والتخطيط لتفجير مصالح يهودية. وتشير تحقيقات أمنية جديدة إلى ارتباطها بطهران.</description>
+  <dc:date>2026-12-18T06:49:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80232223</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/الشرع-وآيزنكوت-أمام-اختبار-التاريخ-سلام-الشجعان-أم-فرصة-ضائعة-أخرى؟/a-80247246?maca=ara-rss-ar-all-1125-rdf">
+  <title>الشرع وآيزنكوت أمام اختبار التاريخ- &quot;سلام الشجعان&quot; أم فرصة ضائعة أخرى؟</title>
+  <link>https://www.dw.com/ar/الشرع-وآيزنكوت-أمام-اختبار-التاريخ-سلام-الشجعان-أم-فرصة-ضائعة-أخرى؟/a-80247246?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>قبل أكثر من ربع قرن كانت سوريا وإسرائيل قاب قوسين أو أدنى من التوصيل لمعاهدة سلام. واليوم يرى البعض أن وصول غادي آيزنكوت لسدة الحكم خلفاً لبنيامين نتنياهو قد يعطي زخماً يدفع باتجاه ترتيبات أمنية، أو حتى اتفاق سلام.</description>
+  <dc:date>2026-12-17T17:56:00Z</dc:date>
+  <dc:subject>الشرق الأوسط</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80247246</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/لون-البول-وعدد-مرات-التبول-ماذا-يحاول-جسمك-إخبارك؟/a-80207950?maca=ara-rss-ar-all-1125-rdf">
+  <title>لون البول وعدد مرات التبول.. ماذا يحاول جسمك إخبارك؟</title>
+  <link>https://www.dw.com/ar/لون-البول-وعدد-مرات-التبول-ماذا-يحاول-جسمك-إخبارك؟/a-80207950?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>يضطر عشاق القهوة إلى الذهاب إلى المرحاض بشكل متكرر، كما تزداد الحاجة إلى التبول لدى كثيرين مع التقدم في العمر. لكن ما المعدل الطبيعي لعدد مرات التبول يومياً؟ وما الذي يكشفه تكرار التبول ولون البول عن حالتنا الصحية؟</description>
+  <dc:date>2026-12-17T05:45:00Z</dc:date>
+  <dc:subject>صحة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80207950</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/فوق-براكين-الأنديز-عقرب-جديد-يثير-فضول-العلماء/a-80203710?maca=ara-rss-ar-all-1125-rdf">
+  <title>فوق براكين الأنديز.. عقرب جديد يثير فضول العلماء</title>
+  <link>https://www.dw.com/ar/فوق-براكين-الأنديز-عقرب-جديد-يثير-فضول-العلماء/a-80203710?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في بيئة بركانية معزولة، على ارتفاع يتجاوز أربعة آلاف متر، اكتشف علماء نوعا جديدا من العقارب لم يُعثر عليه في أي مكان آخر من العالم. ويسلّط هذا الاكتشاف الضوء على تنوع بيولوجي لا يزال مجهولا في واحدة من أقسى مناطق العالم.</description>
+  <dc:date>2026-12-16T07:11:00Z</dc:date>
+  <dc:subject>منوعات</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80203710</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/جيل-الذكاء-الاصطناعي-أطفال-يفكرون-أقل-ويثقون-بالآلة-أكثر/a-80188882?maca=ara-rss-ar-all-1125-rdf">
+  <title>جيل الذكاء الاصطناعي.. أطفال يفكرون أقل ويثقون بالآلة أكثر</title>
+  <link>https://www.dw.com/ar/جيل-الذكاء-الاصطناعي-أطفال-يفكرون-أقل-ويثقون-بالآلة-أكثر/a-80188882?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>يتزايد عدد الشباب في ألمانيا الذين يستخدمون الذكاء الاصطناعي، لا سيما في الدراسة، بل إن بعضهم يثقون في روبوتات الدردشة لدرجة أنهم يفضون إليها بمشاكلهم الشخصية.</description>
+  <dc:date>2026-12-15T16:46:00Z</dc:date>
+  <dc:subject>ثقافة ومجتمع</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80188882</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/هل-يشكل-الغاز-المسيل-للدموع-خطرا-خاصا-على-صحة-النساء؟/a-80177445?maca=ara-rss-ar-all-1125-rdf">
+  <title>هل يشكل الغاز المسيل للدموع خطرا خاصا على صحة النساء؟</title>
+  <link>https://www.dw.com/ar/هل-يشكل-الغاز-المسيل-للدموع-خطرا-خاصا-على-صحة-النساء؟/a-80177445?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>التشنجات والنزيف وحتى الإجهاض: لا تقتصر الأضرار المحتملة للغاز المسيل للدموع على احتجاجات فرنسا، إذ تشير معطيات إلى تضرر كثير من النساء. فهل يجري التقليل من مخاطر هذا الغاز؟ وهل ينبغي حظره؟</description>
+  <dc:date>2026-12-15T07:19:00Z</dc:date>
+  <dc:subject>صحة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80177445</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/خلل-جديد-يضع-واتساب-وإنستغرام-وفيسبوك-خارج-الخدمة-مؤقتا/a-80219074?maca=ara-rss-ar-all-1125-rdf">
+  <title>خلل جديد يضع واتساب وإنستغرام وفيسبوك خارج الخدمة مؤقتا</title>
+  <link>https://www.dw.com/ar/خلل-جديد-يضع-واتساب-وإنستغرام-وفيسبوك-خارج-الخدمة-مؤقتا/a-80219074?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في ظل اعتماد ملايين المستخدمين على المنصات الرقمية في التواصل اليومي، أثار عطل تقني مفاجئ اضطرابا واسعا في خدمات &quot;ميتا&quot; امتدت إلى دول عدة حول العالم، قبل أن تعلن الشركة احتواء الخلل وسط تساؤلات بشأن تكرار الأعطال.</description>
+  <dc:date>2026-12-14T18:06:00Z</dc:date>
+  <dc:subject>منوعات</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80219074</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/أول-مولود-على-المريخ؟-مخاطر-صادمة-تهدد-الحلم/a-80203028?maca=ara-rss-ar-all-1125-rdf">
+  <title>أول مولود على المريخ؟.. مخاطر صادمة تهدد الحلم!</title>
+  <link>https://www.dw.com/ar/أول-مولود-على-المريخ؟-مخاطر-صادمة-تهدد-الحلم/a-80203028?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>يحلم إيلون ماسك ببناء مدينة على المريخ يسكنها مليون شخص، لكن التحدي لا يقتصر على الصواريخ. فالعلماء لا يعرفون ما إذا كان البشر قادرين على الحمل والولادة، أو إن كان الأطفال يستطيعون النمو في جاذبية تعادل ثلث جاذبية الأرض.</description>
+  <dc:date>2026-12-14T16:25:00Z</dc:date>
+  <dc:subject>علوم وتكنولوجيا</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80203028</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/يمين-أم-يسار-لماذا-يفضل-معظم-البشر-استخدام-اليد-اليمنى؟/a-80209481?maca=ara-rss-ar-all-1125-rdf">
+  <title>يمين أم يسار.. لماذا يفضل معظم البشر استخدام اليد اليمنى؟</title>
+  <link>https://www.dw.com/ar/يمين-أم-يسار-لماذا-يفضل-معظم-البشر-استخدام-اليد-اليمنى؟/a-80209481?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في كل مرة نمد فيها أيدينا لالتقاط قلم أو فتح باب، تختار أغلبيتنا اليد اليمنى تلقائياً، في ظاهرة بيولوجية تحكم نحو 90 في المائة من البشر. فهل هذه الهيمنة مجرد صدفة جينية، أم أنها نتيجة تطور معقد داخل أدمغتنا؟</description>
+  <dc:date>2026-12-13T06:14:00Z</dc:date>
+  <dc:subject>علوم وتكنولوجيا</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80209481</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/رويا-كريمي-من-زواج-قسري-في-أفغانستان-إلى-بطولة-كمال-الأجسام/a-80166676?maca=ara-rss-ar-all-1125-rdf">
+  <title>رويا كريمي.. من زواج قسري في أفغانستان إلى بطولة كمال الأجسام</title>
+  <link>https://www.dw.com/ar/رويا-كريمي-من-زواج-قسري-في-أفغانستان-إلى-بطولة-كمال-الأجسام/a-80166676?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>من زواج قسري في سن الرابعة عشرة إلى منصة التتويج بطلةً في كمال الأجسام، قطعت الأفغانية رويا كريمي رحلة استثنائية نحو الحرية، حوّلت خلالها معاناتها إلى مصدر قوة ورسالة أمل لنساء بلدها.</description>
+  <dc:date>2026-12-11T14:30:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80166676</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/إزالة-الجليد-عن-السيارة-حيل-مفيدة-ومخالفات-مكلفة/a-80158230?maca=ara-rss-ar-all-1125-rdf">
+  <title>إزالة الجليد عن السيارة.. حيل مفيدة ومخالفات مكلفة</title>
+  <link>https://www.dw.com/ar/إزالة-الجليد-عن-السيارة-حيل-مفيدة-ومخالفات-مكلفة/a-80158230?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>تشكل طبقة الجليد على زجاج السيارة تحديا يوميا خلال الشتاء، لكن التخلص منها لا يتطلب دائما مكشطة الجليد والجهد المعتاد. تعرف إلى بدائل وحيل عملية تساعدك على إزالة الجليد بسرعة، وتجنب أخطاء قد تكلفك غرامات.</description>
+  <dc:date>2026-12-11T06:38:00Z</dc:date>
+  <dc:subject>علوم وتكنولوجيا</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80158230</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/لامين-يامال-والحقيبة-الوردية-لماذا-أثارت-إطلالته-كل-هذا-الجدل؟/a-80192904?maca=ara-rss-ar-all-1125-rdf">
+  <title>لامين يامال والحقيبة الوردية.. لماذا أثارت إطلالته كل هذا الجدل؟</title>
+  <link>https://www.dw.com/ar/لامين-يامال-والحقيبة-الوردية-لماذا-أثارت-إطلالته-كل-هذا-الجدل؟/a-80192904?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>أشعلت حقيبة لامين يامال الوردية، التفاعل على إنستاغرام. وبين دعم صديقته ولمسة مصممته، هل أراد نجم برشلونة توجيه رسالة تتجاوز الموضة وتهدف لكسر الصور النمطية؟</description>
+  <dc:date>2026-12-10T18:54:00Z</dc:date>
+  <dc:subject>منوعات</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80192904</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/كيف-تعزز-الموسيقى-صحة-الدماغ؟/a-80168325?maca=ara-rss-ar-all-1125-rdf">
+  <title>كيف تعزز الموسيقى صحة الدماغ؟</title>
+  <link>https://www.dw.com/ar/كيف-تعزز-الموسيقى-صحة-الدماغ؟/a-80168325?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>الموسيقى ليست مجرد فن يطرب الآذان، بل أداة تكشف أسرار الدماغ أيضاً. فمن خلال مشروع &quot;النوتات والخلايا العصبية&quot;، يسعى باحثون إلى فهم تأثير الموسيقى على الدماغ عبر تجارب تُجرى مباشرة على الجمهور.</description>
+  <dc:date>2026-12-10T16:34:00Z</dc:date>
+  <dc:subject>ثقافة ومجتمع</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80168325</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/فقر-الدورة-الشهرية-ضريبة-الفوط-الصحية-تشعل-الجدل-في-مصر/a-80179689?maca=ara-rss-ar-all-1125-rdf">
+  <title>&quot;فقر الدورة الشهرية&quot;.. ضريبة &quot;الفوط الصحية&quot; تشعل الجدل في مصر</title>
+  <link>https://www.dw.com/ar/فقر-الدورة-الشهرية-ضريبة-الفوط-الصحية-تشعل-الجدل-في-مصر/a-80179689?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>سخرية واسعة على مواقع التواصل مقابل دعم نسوي وحقوقي. ما القصة الكاملة لمقترح إلغاء الضريبة على الفوط الصحية في مصر؟</description>
+  <dc:date>2026-12-09T20:53:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80179689</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/صراصير-مُزوَّدة-بتكنولوجيا-سيبرانية-قد-تُنقذ-حياة-البشر/a-80157042?maca=ara-rss-ar-all-1125-rdf">
+  <title>صراصير مُزوَّدة بتكنولوجيا سيبرانية قد تُنقذ حياة البشر</title>
+  <link>https://www.dw.com/ar/صراصير-مُزوَّدة-بتكنولوجيا-سيبرانية-قد-تُنقذ-حياة-البشر/a-80157042?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>قد تثير هذه الحشرة اشمئزازك للوهلة الأولى، أو تبدو لك ككائن هارب من أفلام الخيال العلمي المرعبة، لكنها قد تكون سبب نجاتك يوماً ما! إذ صُممت هذه الصراصير للمساعدة في عمليات الإنقاذ داخل المناطق المنكوبة.</description>
+  <dc:date>2026-12-07T22:42:00Z</dc:date>
+  <dc:subject>علوم وتكنولوجيا</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80157042</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/قبل-انطلاق-كأس-العالم-هل-وقعت-البوندسليغا-النسائية-في-فخ-التسلل؟/a-80128026?maca=ara-rss-ar-all-1125-rdf">
+  <title>قبل انطلاق كأس العالم.. هل وقعت البوندسليغا النسائية في فخ التسلل؟</title>
+  <link>https://www.dw.com/ar/قبل-انطلاق-كأس-العالم-هل-وقعت-البوندسليغا-النسائية-في-فخ-التسلل؟/a-80128026?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>مع تبقي ستة أشهر فقط على انطلاق كأس العالم للسيدات في البرازيل، يواجه دوري السيدات الألماني بوندسليغا واقعا قاسيا، بانخفاض قيمة حقوق البث الإعلامي، وتراجع في التغطية التلفزيونية المتاحة مجانا، ورحيل أبرز اللاعبات.</description>
+  <dc:date>2026-12-05T19:13:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80128026</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/عكيد-كابايل-بطل-العالم-الألماني-للملاكمة-في-الوزن-الثقيل-ذو-جذور-كردية/a-80106055?maca=ara-rss-ar-all-1125-rdf">
+  <title>عكيد كابايل.. بطل العالم الألماني للملاكمة في الوزن الثقيل ذو جذور كردية</title>
+  <link>https://www.dw.com/ar/عكيد-كابايل-بطل-العالم-الألماني-للملاكمة-في-الوزن-الثقيل-ذو-جذور-كردية/a-80106055?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>عكيد كابايل، أول بطل عالمي ألماني في الوزن الثقيل منذ 94عاماً، يسير على خطى أسطورة الملاكمة ماكس شميلينغ. وخارج الحلبة، يناضل الألماني ذو الجذور الكردية من أجل الاعتراف بالمهاجرين الأكراد في ألمانيا.</description>
+  <dc:date>2026-12-01T16:42:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80106055</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/ألمانيا-تمجيد-هتلر-أمام-الكاميرا-ينتهي-بإدانة-هتلر-هولندا-والحكم-عليه-بالسجن-والغرامة/a-80086737?maca=ara-rss-ar-all-1125-rdf">
+  <title>ألمانيا: تمجيد هتلر أمام الكاميرا ينتهي بإدانة &quot;هتلر هولندا&quot; والحكم عليه بالسجن والغرامة</title>
+  <link>https://www.dw.com/ar/ألمانيا-تمجيد-هتلر-أمام-الكاميرا-ينتهي-بإدانة-هتلر-هولندا-والحكم-عليه-بالسجن-والغرامة/a-80086737?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>أدانت محكمة ألمانية الناشط المتطرف الهولندي ستيفان ويكامب، المعروف بـ&quot;هتلر هولندا&quot;، بعد تصريحات أشاد فيها بأدولف هتلر ووصفه بـ&quot;العبقري&quot;. المحكمة اعتبرت أن أقواله تجاوزت حدود حرية التعبير وشكلت تحريضا على الكراهية.</description>
+  <dc:date>2026-11-29T15:49:00Z</dc:date>
+  <dc:subject>سياسة واقتصاد</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80086737</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/من-الفتى-الذهبي-إلى-موضع-شك-إصابات-موسيالا-تثير-أسئلة-صعبة-داخل-بايرن/a-80084839?maca=ara-rss-ar-all-1125-rdf">
+  <title>من &quot;الفتى الذهبي&quot; إلى موضع شك.. إصابات موسيالا تثير أسئلة صعبة داخل بايرن</title>
+  <link>https://www.dw.com/ar/من-الفتى-الذهبي-إلى-موضع-شك-إصابات-موسيالا-تثير-أسئلة-صعبة-داخل-بايرن/a-80084839?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>بعد أقل من عامين على تمديد عقده الضخم مع بايرن ميونيخ، يجد جمال موسيالا نفسه في قلب عاصفة من الإصابات والشكوك. تصريحات هونيس ورومينيغه أشعلت الجدل، فيما يتمسك النادي ولاعبوه بدعم نجمهم الشاب.</description>
+  <dc:date>2026-11-28T15:29:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80084839</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/معركة-الأصوات-والنفوذ-من-يظفر-برئاسة-الفيفا؟/a-80001124?maca=ara-rss-ar-all-1125-rdf">
+  <title>معركة الأصوات والنفوذ.. من يظفر برئاسة الفيفا؟</title>
+  <link>https://www.dw.com/ar/معركة-الأصوات-والنفوذ-من-يظفر-برئاسة-الفيفا؟/a-80001124?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>يبدو جياني إنفانتينو الأوفر حظا للفوز بولاية جديدة على رأس الفيفا عام 2027، لكنه يواجه منافسة من رئيس الاتحاد الفرنسي فيليب ديالو والياباني تاشيما. فما أبرز القضايا التي يطرحها المرشحون؟ وما فرص كل منهم في حسم السباق؟</description>
+  <dc:date>2026-11-21T15:59:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80001124</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/في-بلاك-فرايداي-لا-تدع-حمى-التخفيضات-تحرق-محفظتك/a-80002466?maca=ara-rss-ar-all-1125-rdf">
+  <title>في &quot;بلاك فرايداي&quot;.. لا تدع حمى التخفيضات تحرق محفظتك</title>
+  <link>https://www.dw.com/ar/في-بلاك-فرايداي-لا-تدع-حمى-التخفيضات-تحرق-محفظتك/a-80002466?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>خلف حمى بلاك فرايداي بتخفيضاته الهائلة وعروضه التي لا تقاوم، قد تختبئ فخاخ تستهدف محفظتك وبياناتك. فكيف تتسوق بذكاء وتتجنب الاحتيال؟</description>
+  <dc:date>2026-11-21T05:50:00Z</dc:date>
+  <dc:subject>منوعات</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>80002466</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/رغم-التجديد-حتى-2030-رحيل-حسام-حسن-وتكليف-علي-ماهر-بقيادة-الفراعنة/a-79888111?maca=ara-rss-ar-all-1125-rdf">
+  <title>رغم التجديد حتى 2030 .. رحيل حسام حسن وتكليف علي ماهر بقيادة الفراعنة</title>
+  <link>https://www.dw.com/ar/رغم-التجديد-حتى-2030-رحيل-حسام-حسن-وتكليف-علي-ماهر-بقيادة-الفراعنة/a-79888111?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>أنهى الاتحاد المصري لكرة القدم مشوار حسام حسن مع المنتخب رغم قيادته &quot;الفراعنة&quot; إلى كأس العالم 2026 وتحقيق نتائج لافتة، معلناً تعيين علي ماهر لقيادة الفريق قبل الاستحقاقات القارية المقبلة.</description>
+  <dc:date>2026-11-07T19:16:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>79888111</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/صلاح-مانيا-تركيا-تصاب-بهوس-محمد-صلاح/a-79883873?maca=ara-rss-ar-all-1125-rdf">
+  <title>&quot;صلاح مانيا&quot;.. تركيا تصاب بهوس محمد صلاح!</title>
+  <link>https://www.dw.com/ar/صلاح-مانيا-تركيا-تصاب-بهوس-محمد-صلاح/a-79883873?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>بعيدا عن صخب الملاعب الإنجليزية وضغوط النجومية التي رافقته لسنوات مع ليفربول، يعيش محمد صلاح تجربة مختلفة في مدينة طرابزون التركية، إذ يستمتع بحياة أكثر هدوءا وبساطة وسط استقبال حافل وحفاوة جماهيرية استثنائية منذ وصوله.</description>
+  <dc:date>2026-11-07T16:08:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>79883873</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/ورطة-حسام-حسن-صراع-الزوجات-وصلاح-والفيفا-يفتح-باب-الرحيل-عن-منتخب-مصر/a-79874447?maca=ara-rss-ar-all-1125-rdf">
+  <title>ورطة حسام حسن.. صراع الزوجات وصلاح والفيفا يفتح باب الرحيل عن منتخب مصر</title>
+  <link>https://www.dw.com/ar/ورطة-حسام-حسن-صراع-الزوجات-وصلاح-والفيفا-يفتح-باب-الرحيل-عن-منتخب-مصر/a-79874447?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>تصاعدت أزمات حسام حسن داخل الملعب وخارجه خلال الفترة الأخيرة، من الجدل حول حياته الشخصية وصراع زوجاته إلى عقوبة الفيفا وحتى الخلاف مع محمد صلاح. فهل بات رحيله عن قيادة الفراعنة وشيكا؟</description>
+  <dc:date>2026-11-06T11:55:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>79874447</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/ارتجاج-القلب-عندما-تكون-لحظة-الضربة-أخطر-من-قوتها/a-79851607?maca=ara-rss-ar-all-1125-rdf">
+  <title>ارتجاج القلب.. عندما تكون لحظة الضربة أخطر من قوتها</title>
+  <link>https://www.dw.com/ar/ارتجاج-القلب-عندما-تكون-لحظة-الضربة-أخطر-من-قوتها/a-79851607?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>تعيد وفاة لاعب تينيريفي إلى الواجهة المخاطر الصحية الكامنة في الملاعب، وفي مقدمتها &quot;ارتجاج القلب&quot;، وهي حالة نادرة لكنها شديدة الخطورة، إذ قد تتسبب ضربة مفاجئة في الصدر بتوقف القلب خلال ثوانٍ، لتتحول لحظة عابرة إلى مأساة.</description>
+  <dc:date>2026-11-04T15:15:00Z</dc:date>
+  <dc:subject>صحة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>79851607</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/ميركل-توجه-رسالة-مؤثرة-لمدرب-بايرن-ميونخ-كومباني-بعد-وعكته-الصحية/a-79814850?maca=ara-rss-ar-all-1125-rdf">
+  <title>ميركل توجه رسالة مؤثرة لمدرب بايرن ميونخ كومباني بعد وعكته الصحية</title>
+  <link>https://www.dw.com/ar/ميركل-توجه-رسالة-مؤثرة-لمدرب-بايرن-ميونخ-كومباني-بعد-وعكته-الصحية/a-79814850?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>في لفتة إنسانية لافتة، أعربت المستشارة الألمانية السابقة أنغيلا ميركل عن تعاطفها مع مدرب بايرن ميونخ فينسنت كومباني، بعد تعرضه لوعكة صحية مفاجئة. ميركل استحضرت أيضا تجربتها الشخصية مع الضغط، ووجهت رسالة إلى كومباني.</description>
+  <dc:date>2026-11-01T07:10:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>79814850</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/وداعا-للعنة-هاري-كين-يبلغ-قمة-المجد-الكروي/a-79774131?maca=ara-rss-ar-all-1125-rdf">
+  <title>وداعا للعنة.. هاري كين يبلغ قمة المجد الكروي</title>
+  <link>https://www.dw.com/ar/وداعا-للعنة-هاري-كين-يبلغ-قمة-المجد-الكروي/a-79774131?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>من سنوات طويلة من الخيبة والانتظار إلى قمة المجد الكروي، كتب نجم بايرن ميونيخ هاري كين فصلا جديدا في مسيرته، بعدما خطف الأضواء بتتويجه بالكرة الذهبية، في إنجاز مستحق احتفت به الصحافة الأوروبية.</description>
+  <dc:date>2026-10-27T11:25:00Z</dc:date>
+  <dc:subject>رياضة</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>79774131</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/ar/سيارات-تتحول-إلى-أسلحة-هجمات-دهس-دامية-في-ألمانيا/a-78121637?maca=ara-rss-ar-all-1125-rdf">
+  <title>سيارات تتحول إلى أسلحة.. هجمات دهس دامية في ألمانيا</title>
+  <link>https://www.dw.com/ar/سيارات-تتحول-إلى-أسلحة-هجمات-دهس-دامية-في-ألمانيا/a-78121637?maca=ara-rss-ar-all-1125-rdf</link>
+  <description>من أسواق عيد الميلاد إلى الشوارع المزدحمة، تتكرر هجمات الدهس في مدن ألمانية مختلفة بدوافع متباينة، تتراوح بين الإرهاب والاضطرابات النفسية، ما يطرح تساؤلات معقدة حول الأمن والوقاية.</description>
+  <dc:date>2026-07-26T17:00:00Z</dc:date>
+  <dc:subject>ألمانيا</dc:subject>
+  <dc:language>ar</dc:language>
+  <dwsyn:contentID>78121637</dwsyn:contentID>
+ </item>
+</rdf:RDF>

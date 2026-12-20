@@ -1,7 +1,3 @@
-> **Superseded for this deployment.** This page describes the Fly.io plan, which
-> needs a card on file. The free, no-card deployment is in `DEPLOY-FREE.md`,
-> with the phone guide in `PHONE-GUIDE.md`.
-
 # Deploying Orbis
 
 One page, exact commands, no memory required. If you are reading this cold: the
