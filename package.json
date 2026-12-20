@@ -1,0 +1,47 @@
+{
+  "name": "orbis-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Orbis social app backend: Node.js + Express + SQLite (better-sqlite3)",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check:mounts": "node scripts/check-mounts.js",
+    "check:placeholders": "node scripts/check-placeholders.js",
+    "dev": "node --watch src/server.js",
+    "reindex": "node scripts/reindex.js",
+    "seed": "node scripts/seed.js",
+    "start": "node src/server.js",
+    "test:ai": "node test/ai.mjs",
+    "test:cast": "node test/content-cast.mjs",
+    "test:communities": "node test/communities.mjs",
+    "test:content": "node test/content-depth.mjs",
+    "test:counters": "node test/counters.mjs",
+    "test:docs": "node scripts/check-docs.js && node scripts/check-mounts.js && node scripts/check-placeholders.js && node scripts/check-punctuation.js",
+    "test:e2e": "node test/e2e.mjs",
+    "test:features": "node test/features.mjs",
+    "test:likes": "node test/likes.mjs",
+    "test:mentions": "node test/mentions.mjs",
+    "test:provisional": "node test/provisional.mjs",
+    "test:ranking": "node test/ranking-cost.js",
+    "test:security": "node test/security.mjs",
+    "test:seed": "node test/seed-check.mjs",
+    "test:spaces": "node test/spaces.mjs",
+    "test:storage": "node test/storage.mjs",
+    "test:replies": "node test/replies.mjs",
+    "test:comment-likes": "node test/comment-likes.mjs"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2"
+  }
+}
